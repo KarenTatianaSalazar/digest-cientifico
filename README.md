@@ -41,23 +41,6 @@ Cada fuente tiene un tope de consultas por ejecución, una pausa entre llamadas 
 4. Ordena por citas y separa los preprints en un bloque aparte.
 5. Genera `docs/index.html`, `docs/digest.md` y una copia en `docs/archive/`.
 
-## Publicarlo
-
-1. Sube esta carpeta a un repositorio público.
-2. En Settings → Pages, publica desde la rama `main`, carpeta `/docs`.
-3. En Settings → Actions → General, activa "Read and write permissions".
-4. En Settings → Secrets and variables → Actions, crea `CONTACT_EMAIL` con un correo del proyecto (Unpaywall lo exige). `OPENALEX_API_KEY`, `S2_API_KEY` y `OPENCITATIONS_TOKEN` son opcionales.
-5. En Actions → Weekly digest → Run workflow, genera la primera edición. Después corre solo cada lunes.
-
-Para correrlo en local:
-
-```bash
-pip install -r requirements.txt
-python generate_digest.py
-```
-
-Los topes y opciones se ajustan con variables de entorno, documentadas en `config.py`.
-
 ## Limitaciones
 
 - No hay una métrica abierta de "lo más leído". Se ordena por citas tempranas, que favorecen trabajos que ya circulaban como preprint.
