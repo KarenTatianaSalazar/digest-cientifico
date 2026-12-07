@@ -1,6 +1,6 @@
 # Digest científico semanal
 
-Sitio: `https://karentatianasalazar.github.io/digest-cientifico/` · Última edición en Markdown: [docs/digest.md](docs/digest.md)
+Sitio: https://karentatianasalazar.github.io/digest-cientifico/ · Última edición en Markdown: [docs/digest.md](docs/digest.md)
 
 Un pipeline en Python que cada lunes reúne los artículos científicos más destacados de la semana, los organiza en cinco áreas y los publica como un sitio estático. Es open source y no usa ningún servicio de pago.
 
