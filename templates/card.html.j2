@@ -1,0 +1,13 @@
+<article>
+  <div class="chips">
+    {% if p.label == 'Preprint' %}<span class="chip pre">Preprint</span>{% elif 'Working' in p.label %}<span class="chip wp">{{ p.label }}</span>{% elif p.label != 'Artículo' %}<span class="chip clin">{{ p.label }}</span>{% endif %}
+    {% if p.tags %}{% for t in p.tags %}<span class="chip" title="MeSH">{{ t }}</span>{% endfor %}{% elif p.subfield %}<span class="chip">{{ p.subfield }}</span>{% elif p.topic %}<span class="chip">{{ p.topic }}</span>{% endif %}
+    {% if p.oa %}<span class="chip oa">Acceso abierto</span>{% endif %}
+  </div>
+  <h3><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a></h3>
+  <div class="meta">{{ p.authors }}</div>
+  <div class="meta"><i>{{ p.venue }}</i> · {{ p.date }}{% if p.citations or p.oc_citations %} · {{ p.citations }} citas{% if p.oc_citations %} · {{ p.oc_citations }} en OpenCitations{% endif %}{% endif %} · vía {{ p.source }}</div>
+  {% if p.tldr %}<p class="tldr"><b>TL;DR · Semantic Scholar</b>{{ p.tldr }}</p>{% endif %}
+  {% if p.abstract %}<details><summary>Resumen</summary>{{ p.abstract }}</details>{% endif %}
+  <div class="links">{% if p.pdf %}<a href="{{ p.pdf }}" target="_blank" rel="noopener">PDF abierto</a>{% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}</div>
+</article>

@@ -1,0 +1,21 @@
+# Digest científico semanal · {{ d.week_start }} – {{ d.week_end }}
+
+{{ d.total }} trabajos en 5 áreas OCDE FORD. Fuentes: {{ d.sources|join(', ') }}.
+
+{% for s in d.sections %}
+## {{ s.name }} ({{ s.papers|length }})
+{% for p in s.papers %}
+- **[{{ p.title }}]({{ p.url }})**{% if p.label != 'Artículo' %} `{{ p.label }}`{% endif %}  
+  {{ p.authors }} · *{{ p.venue }}* · {{ p.date }}{% if p.citations or p.oc_citations %} · citas: {{ p.citations }}{% if p.oc_citations %} (OpenCitations: {{ p.oc_citations }}){% endif %}{% endif %}{% if p.pdf %} · [PDF]({{ p.pdf }}){% endif %}{% if p.tags %}  
+  MeSH: {{ p.tags|join(', ') }}{% endif %}{% if p.tldr %}  
+  > {{ p.tldr }}{% endif %}
+{% endfor %}
+{% if not s.papers %}_Sin trabajos nuevos esta semana._
+{% endif %}
+{% endfor %}
+---
+## Aviso
+
+Nada de este contenido me pertenece. Los artículos, resúmenes y metadatos son de sus autores y editoriales. Aquí solo se enlaza a las fuentes originales, sin alojar PDFs y sin fines comerciales.
+
+Generado automáticamente el {{ d.generated_at }} · código abierto (MIT) de Karen Salazar.
