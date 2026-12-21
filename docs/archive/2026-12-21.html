@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digest científico · semana 2026-12-14 – 2026-12-21</title>
+<meta name="description" content="Digest semanal de artículos científicos por áreas OCDE FORD (OpenAlex, arXiv, Semantic Scholar).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sumario de una revista científica, sobrio y preciso
+   IDEA: la "tabla de contenidos" de un número semanal impreso
+   PICTURE: barra de composición del número por área, con conteos
+   COLOUR and TYPE: blanco papel, tinta, un color por área; Source Serif 4 + Inter
+   LAYOUT: cabecera de número, barra, pestañas por área, rejilla de fichas */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#111315);--card:light-dark(#ffffff,#1a1d20);--ink:light-dark(#16181b,#ebeced);--mute:light-dark(#5b6168,#a2a8ae);--line:light-dark(#e2dfd8,#2c3034);--acc:light-dark(#1f4f9c,#8db4ff);--chip:light-dark(#f0eee9,#262a2e);
+--naturales:light-dark(#22795a,#5fcf9d);--ingenieria:light-dark(#1f5fbf,#83adff);--medicas:light-dark(#b3324a,#f38b9c);--sociales:light-dark(#9a6200,#e9b75a);--humanidades:light-dark(#6a46a8,#bba0f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:36px 0 20px;border-bottom:2px solid var(--ink)}
+.issue{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:10px}
+h1{font:600 clamp(2rem,5vw,3.2rem)/1.05 "Source Serif 4",Georgia,serif;margin:18px 0 8px;text-wrap:balance}
+.lede{color:var(--mute);margin:0 0 20px;max-width:68ch}
+.bar{display:flex;height:46px;border-radius:6px;overflow:hidden;gap:2px}
+.bar a{background:var(--c);color:#fff;text-decoration:none;display:flex;align-items:center;padding:0 10px;font-weight:600;font-size:.9rem;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:.88rem}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:10px;height:10px;border-radius:2px;background:var(--c)}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:8px;padding-block:10px;overflow-x:auto;align-items:center}
+nav.tabs a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:.9rem;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+nav.tabs a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+nav.tabs a i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+#q{flex:1 0 180px;font:16px Inter,sans-serif;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);min-height:40px}
+section{margin-top:40px}
+section h2{display:flex;align-items:baseline;gap:10px;font:600 1.6rem/1.15 "Source Serif 4",Georgia,serif;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+section h2 small{font:500 .85rem Inter,sans-serif;color:var(--mute)}
+section h2::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--c);flex:none;align-self:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+article h3{font:600 1.08rem/1.3 "Source Serif 4",Georgia,serif;margin:0}
+article h3 a{color:inherit;text-decoration:none}article h3 a:hover{text-decoration:underline;text-decoration-color:var(--c)}
+.meta{font-size:.84rem;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.75rem;background:var(--chip);border-radius:5px;padding:2px 7px}
+.chip.pre{background:light-dark(#fff0d1,#3b2f17);color:light-dark(#764800,#f2c879)}.chip.wp{background:light-dark(#fde1e5,#3d1d23);color:light-dark(#8a1c2b,#f3a3ad)}
+.chip.oa{background:light-dark(#ddf2e6,#173426);color:light-dark(#1d6b43,#8fe0b5)}
+.tldr{font-size:.92rem;border-left:3px solid var(--c);padding:2px 0 2px 10px;margin:0}
+.tldr b{font-size:.75rem;font-weight:600;color:var(--mute);display:block}
+details{font-size:.88rem;color:var(--mute)}summary{cursor:pointer;color:var(--acc);min-height:28px}
+h3.sub{font:600 1.05rem/1.3 "Source Serif 4",Georgia,serif;margin:22px 0 10px;color:var(--mute)}h3.sub small{font:400 .8rem Inter,sans-serif}
+.chip.clin{background:light-dark(#e4ecfb,#1c2840);color:light-dark(#1f4f9c,#9fc0ff)}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:.86rem;margin-top:auto}.links a{color:var(--acc);font-weight:500}
+.empty{color:var(--mute);font-style:italic}
+footer{margin-top:48px;padding:20px 0 40px;color:var(--mute);font-size:.86rem;border-top:2px solid var(--ink)}
+footer a{color:var(--acc)}footer h2.aviso{font:600 1rem/1.3 "Source Serif 4",Georgia,serif;color:var(--ink);margin:18px 0 4px}footer p{margin:0 0 8px}
+@media(max-width:600px){.bar a span{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="issue"><span>Digest científico semanal</span><span>Semana del 2026-12-14 al 2026-12-21</span></div>
+  <h1>65 trabajos nuevos en cinco áreas del conocimiento</h1>
+  <p class="lede">Artículos de revistas indexadas, preprints y working papers de los últimos siete días, clasificados según las áreas OCDE FORD 2015. Ordenados por citas tempranas (OpenAlex contrastado con OpenCitations), con TL;DR de Semantic Scholar y enlace al PDF abierto cuando existe.</p>
+  <div class="bar" role="img" aria-label="Distribución de trabajos por área">
+    <a href="#naturales" style="--c:var(--naturales);flex:14">14<span>&nbsp;· Naturales</span></a><a href="#ingenieria" style="--c:var(--ingenieria);flex:13">13<span>&nbsp;· Ingeniería</span></a><a href="#medicas" style="--c:var(--medicas);flex:17">17<span>&nbsp;· Salud</span></a><a href="#sociales" style="--c:var(--sociales);flex:13">13<span>&nbsp;· Sociales</span></a><a href="#humanidades" style="--c:var(--humanidades);flex:8">8<span>&nbsp;· Humanidades</span></a>
+  </div>
+  <div class="legend"><span style="--c:var(--naturales)"><i></i>Ciencias naturales y exactas · 14</span><span style="--c:var(--ingenieria)"><i></i>Ingeniería y tecnología · 13</span><span style="--c:var(--medicas)"><i></i>Ciencias médicas y de la salud · 17</span><span style="--c:var(--sociales)"><i></i>Ciencias sociales · 13</span><span style="--c:var(--humanidades)"><i></i>Humanidades y artes · 8</span></div>
+</header>
+<nav class="tabs"><div class="wrap">
+  <a href="#naturales" style="--c:var(--naturales)"><i></i>Ciencias naturales y exactas</a><a href="#ingenieria" style="--c:var(--ingenieria)"><i></i>Ingeniería y tecnología</a><a href="#medicas" style="--c:var(--medicas)"><i></i>Ciencias médicas y de la salud</a><a href="#sociales" style="--c:var(--sociales)"><i></i>Ciencias sociales</a><a href="#humanidades" style="--c:var(--humanidades)"><i></i>Humanidades y artes</a>
+  <input id="q" type="search" placeholder="Filtrar por título, autor, revista…" aria-label="Filtrar trabajos">
+</div></nav>
+<main class="wrap">
+
+<section id="naturales" style="--c:var(--naturales)">
+  <h2>Ciencias naturales y exactas <small>14 trabajos</small></h2>
+  <div class="grid">
+  <article>
+  <div class="chips">
+    
+    <span class="chip">Condensed Matter Physics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1126/science.adw7532" target="_blank" rel="noopener">Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators</a></h3>
+  <div class="meta">Fan Xu, Zheng Sun, Jiayi Li, Ce Zheng, et al.</div>
+  <div class="meta"><i>Science</i> · 2026-12-17 · 194 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases. Flat Chern bands can, in principle, host exotic superconducting phases together with fractional topological phases. Here, we report the observation of integer and fractional quantum anomalous Hall effects, the reentrant quantum anomalous Hall effect, and signatures of superconductivity within the…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2504.06972" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1126/science.adw7532" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Nuclear and High Energy Physics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1103/tnvr-r2bn" target="_blank" rel="noopener">Dark matter at the kinematic edge: Interpreting the 248 keV LZ nuclear-recoil candidate</a></h3>
+  <div class="meta">Mattia Di Mauro</div>
+  <div class="meta"><i>Physical Review D</i> · 2026-12-17 · 115 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The LUX-ZEPLIN (LZ) Collaboration recently reported one event consistent with a 248 keV nuclear recoil in a 2.84 tonne-year exposure, with a maximum local significance of 3.4σ and a global significance of 2.6σ. We investigate whether the dark matter (DM)–nucleon interactions favored by this high-energy event can arise from particle DM models that simultaneously reproduce the observed relic abundance and satisfy…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2609.02608" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1103/tnvr-r2bn" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Astronomy and Astrophysics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1103/fppy-s1pb" target="_blank" rel="noopener">Dark Energy Survey year 6 results: Cosmological constraints from cosmic shear</a></h3>
+  <div class="meta">Timothy M. C. Abbott, Michel Aguena, A. Alarcon, O. Alves, et al.</div>
+  <div class="meta"><i>Physical Review D</i> · 2026-12-17 · 100 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We present legacy cosmic shear measurements and cosmological constraints using six years of Dark Energy Survey (DES) imaging data. From these data, we study $ 140 m i l l i o n g a l a x i e s ( 8.29 g a l a x i e s / a r c m i n ^2$) that are 50% complete at i = 24.0 mag and extend beyond z = 1.2 . We divide the galaxies into four redshift bins, and obtain cosmic shear measurement with a signal-to-noise of 83, a…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2602.10065" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1103/fppy-s1pb" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Applied Mathematics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1007/s00222-026-01466-w" target="_blank" rel="noopener">The matrix $\mathbf{A}_{2}$ conjecture fails</a></h3>
+  <div class="meta">Komla Domelevo, Stefanie Petermichl, Sergei Treil, Alexander Volberg</div>
+  <div class="meta"><i>Inventiones mathematicae</i> · 2026-12-15 · 51 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We show that the famous matrix $\mathbf{A}_{2}$ A 2 conjecture is false: there exists no universal constant $C&lt;\infty $ C &lt; ∞ such that the norm of the Hilbert transform in the weighted space $L^{2}(W)$ L 2 (W) is bounded above by $C[W]_{\mathbf {A}_{2}}$ C [W] A 2, where $[W]_{\mathbf {A}_{2}}$ [W] A 2 denotes the $\mathbf{A}_{2}$ A 2 characteristic of the weight $W$ W. We construct $2\times 2$ 2 × 2 matrix-valued…</details>
+  <div class="links"><a href="https://link.springer.com/content/pdf/10.1007/s00222-026-01466-w.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1007/s00222-026-01466-w" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Condensed Matter Physics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1103/vpms-wrpg" target="_blank" rel="noopener">Opposite-mirror-parity scattering as the origin of superconductivity in strained bilayer nickelates</a></h3>
+  <div class="meta">Congcong Le, Jun Zhan, Xianxin Wu, Jiangping Hu</div>
+  <div class="meta"><i>Physical review. B./Physical review. B</i> · 2026-12-17 · 49 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We study the electronic structure and doping-dependent instabilities of strained La 3 Ni 2 O 7 thin films using first-principles and functional renormalization group methods. We demonstrate that ordering tendencies are governed by Fermi surface scattering between electrons of opposite mirror parity. Under moderate hole doping, when the d z 2 bonding band becomes incipient or crosses the Fermi level, robust s ± -wave…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2501.14665" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1103/vpms-wrpg" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Atomic and Molecular Physics, and Optics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1103/s5z8-5v7x" target="_blank" rel="noopener">Locality of Quantum Theory Does Not Require Complex Numbers</a></h3>
+  <div class="meta">Timothée Hoffreumon, Mischa Prebin Woods</div>
+  <div class="meta"><i>Physical Review Letters</i> · 2026-12-18 · 44 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Complex numbers are central to the standard formulation of quantum theory, but whether they are fundamentally necessary remains unsettled. Familiar real formulations reproduce quantum predictions but fail to be representation-local: local physical operations need not correspond to local entities in the mathematical representation. Here we show that representation-local formulations based solely on real numbers…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2504.02808" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1103/s5z8-5v7x" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Nuclear and High Energy Physics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1103/ht19-gkdh" target="_blank" rel="noopener">Warped extra dimensional inelastic dark matter candidate for the LZ 248 keV event</a></h3>
+  <div class="meta">Vincent S. H. Lee, Lisa Randall</div>
+  <div class="meta"><i>Physical Review Letters</i> · 2026-12-18 · 43 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The recent result by the LUX-ZEPLIN (LZ) experiment of a single nuclear-recoil event at 248 k e V suggests an interpretation in terms of inelastic scattering between dark matter (DM) and the xenon target. The widely considered thermal Higgsino DM with m χ ∼ ~TeV and mass splitting δ ∼ 350 ~keV is essentially excluded by solar capture and in tension with the absence of recoils above the LZ search window. However we…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2609.09136" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1103/ht19-gkdh" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Nuclear and High Energy Physics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1103/lhpb-v7q7" target="_blank" rel="noopener">Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory</a></h3>
+  <div class="meta">Gert Aarts, Diaa Eddin Habibi, Andreas Ipp, David I. Müller, et al.</div>
+  <div class="meta"><i>Physical Review Letters</i> · 2026-12-18 · 37 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We demonstrate that gauge equivariant diffusion models can accurately model the physics of non-Abelian lattice gauge theory using the Metropolis-adjusted annealed Langevin algorithm, as exemplified by computations in two-dimensional U(2) and SU(2) gauge theories. Our network architecture is based on lattice gauge equivariant convolutional neural networks, which respect local and global symmetries on the lattice.…</details>
+  <div class="links"><a href="https://doi.org/10.1103/lhpb-v7q7" target="_blank" rel="noopener">DOI</a></div>
+</article>
+  </div>
+  <h3 class="sub">Preprints y working papers <small>sin revisión por pares</small></h3><div class="grid">
+  <article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Nuclear and High Energy Physics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.20944/preprints202612.1513.v1" target="_blank" rel="noopener">The Static Weak Field of Regge Calculus on the D4 Lattice: Exact Linear Solution and Second-Order Operator Tests</a></h3>
+  <div class="meta">Raghu Kulkarni</div>
+  <div class="meta"><i>Preprints.org</i> · 2026-12-15 · 8 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We study the static field of Euclidean Regge calculus on a triangulation of the D4 root lattice for a source that couples as a rest mass, keeping all 15 edges per site: 12 bonds and 3 diagonals of the Delaunay 16-cells. At first order we solve the lattice equations exactly, in momentum space and on tori up to 4×24³. The Newtonian normalization and γ, defined to be exactly invariant under the lattice gauge…</details>
+  <div class="links"><a href="https://doi.org/10.20944/preprints202612.1513.v1" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Synthetic biology</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1" target="_blank" rel="noopener">Programmable Color and Optical Function in Engineered Living Materials</a></h3>
+  <div class="meta">Blanch Asensio, M., Munoz-Guamuro, G., Muhovic, B., Duong, C. N., et al.</div>
+  <div class="meta"><i>bioRxiv</i> · 2026-12-18 · vía bioRxiv</div>
+  
+  <details><summary>Resumen</summary>Nearly every manufactured object is colored, yet almost none produces its own color. Instead, color is introduced through dyes, pigments, or coatings, often at substantial environmental cost. Living organisms work differently, generating optical properties from genetically encoded molecules assembled as they grow. Engineered Living Materials (ELMs) could, in principle, do the same, but existing approaches have…</details>
+  <div class="links"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.17.774826" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Microbiology</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1" target="_blank" rel="noopener">CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses</a></h3>
+  <div class="meta">Fitzpatrick, A. H., Rupnik, A., Crispie, F., Keaveney, S., et al.</div>
+  <div class="meta"><i>bioRxiv</i> · 2026-12-18 · vía bioRxiv</div>
+  
+  <details><summary>Resumen</summary>Norovirus causes approximately 18% of acute gastroenteritis worldwide, while sapovirus causes 4 to 7% of cases, particularly in young children. Both viruses evolve rapidly due to an error prone polymerase and frequent recombination between the polymerase and capsid genes. Emerging variants evade temporal population immunity, necessitating dual typing of both regions during surveillance and outbreaks. Many…</details>
+  <div class="links"><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.16.774617" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">hep-th</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31355v1" target="_blank" rel="noopener">Stasis in the string landscape</a></h3>
+  <div class="meta">Muthusamy Rajaguru, Flavio Tonioni</div>
+  <div class="meta"><i>arXiv hep-th</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution of the modulus controlling its masses, which in turn decrease precisely as the inverse scale factor. The…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31355v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">quant-ph</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31354v1" target="_blank" rel="noopener">Bypassing slow metastable relaxation by shaping quantum fluctuations</a></h3>
+  <div class="meta">Kilian Seibold, Sayak Ray</div>
+  <div class="meta"><i>arXiv quant-ph</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31354v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">math-ph</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31353v1" target="_blank" rel="noopener">The generalized Landau paradigm for quasi-local algebras</a></h3>
+  <div class="meta">Corey Jones</div>
+  <div class="meta"><i>arXiv math-ph</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31353v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article>
+  </div>
+  
+</section>
+
+<section id="ingenieria" style="--c:var(--ingenieria)">
+  <h2>Ingeniería y tecnología <small>13 trabajos</small></h2>
+  <div class="grid">
+  <article>
+  <div class="chips">
+    
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3874850" target="_blank" rel="noopener">Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation</a></h3>
+  <div class="meta">Zhenqian Shen, Yongqi Zhang, Lanning Wei, Huan Qi Zhao, et al.</div>
+  <div class="meta"><i>ACM Computing Surveys</i> · 2026-12-17 · 638 citas · vía OpenAlex</div>
+  <p class="tldr"><b>TL;DR · Semantic Scholar</b>A unified formulation and conceptual analysis is provided, organizing AutoML around configurable solution spaces, optimization procedures, evaluation feedback and resource constraints, which expand AutoML from model-centric configuration toward the optimization of complete AI and research workflows.</p>
+  <details><summary>Resumen</summary>Machine learning (ML) methods have been developing rapidly, but selecting and configuring appropriate methods to achieve desired performance has become increasingly difficult and time-consuming. To address this challenge, automated machine learning (AutoML) has emerged as a data-driven approach to identifying effective ML configurations for given tasks. In this paper, we provide a comprehensive survey of this topic.…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3874850" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Information Systems</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3796507" target="_blank" rel="noopener">Large Language Model-Based Agents for Software Engineering: A Survey</a></h3>
+  <div class="meta">Liu Jun-wei, Kaixin Wang, Yixuan Chen, Xin Peng, et al.</div>
+  <div class="meta"><i>ACM Transactions on Software Engineering and Methodology</i> · 2026-12-16 · 381 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3796507" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Software</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3799693" target="_blank" rel="noopener">A Systematic Literature Review on Large Language Models for Automated Program Repair</a></h3>
+  <div class="meta">Quanjun Zhang, Chunrong Fang, Yang Xie, Yuxiang Ma, et al.</div>
+  <div class="meta"><i>ACM Transactions on Software Engineering and Methodology</i> · 2026-12-16 · 213 citas · vía OpenAlex</div>
+  <p class="tldr"><b>TL;DR · Semantic Scholar</b>This work provides the first systematic literature review to summarize the applications of LLMs in APR between 2020 and 2025 and provides a systematic overview of the research landscape to the APR community, helping researchers gain a comprehensive understanding of achievements and promote future research.</p>
+  <details><summary>Resumen</summary>Automated Program Repair (APR) attempts to patch software bugs and reduce manual debugging efforts. Very recently, with the advances in Large Language Models (LLMs), a rapidly increasing number of APR techniques have been proposed, significantly facilitating software development and maintenance and demonstrating remarkable performance. However, due to ongoing explorations in the LLM-based APR field, it is…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3799693" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3873141" target="_blank" rel="noopener">LLM4SR: A Survey on Large Language Models for Scientific Research</a></h3>
+  <div class="meta">Ziming Luo, Zonglin Yang, Zheng Xu, Wei Yang, et al.</div>
+  <div class="meta"><i>ACM Computing Surveys</i> · 2026-12-17 · 167 citas · vía OpenAlex</div>
+  <p class="tldr"><b>TL;DR · Semantic Scholar</b>Comparisons identify research directions for integrating LLMs into scientific workflows with domain-appropriate validation and explicit human responsibilities by distinguishing task-level performance from evidence of scientific validity.</p>
+  <details><summary>Resumen</summary>Large Language Models (LLMs) increasingly support tasks throughout the scientific research cycle. This survey organizes their applications into four stages: hypothesis discovery, experiment planning and implementation, scientific writing, and peer reviewing. For each stage, we compare representative methods, benchmarks, and evaluation criteria, distinguishing task-level performance from evidence of scientific…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3873141" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3807666" target="_blank" rel="noopener">Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents</a></h3>
+  <div class="meta">Yuyou Gan, Yi Yang, Z W, Ping He, et al.</div>
+  <div class="meta"><i>ACM Transactions on Software Engineering and Methodology</i> · 2026-12-16 · 136 citas · vía OpenAlex</div>
+  <p class="tldr"><b>TL;DR · Semantic Scholar</b>This survey systematizes the threat landscape for LLM-based agents from a software engineering perspective and proposes a taxonomy organized by threat sources and their impacts across the software lifecycle, explicitly capturing cross-module and cross-stage attack surfaces.</p>
+  <details><summary>Resumen</summary>Large Language Models (LLMs) are increasingly embedded into software engineering workflows as autonomous or semi-autonomous agents for code generation, test synthesis, tool orchestration, and end-to-end task automation. While these agentic capabilities promise substantial productivity and quality gains, they also introduce distinct security and privacy risks at the levels of artifacts, processes, and socio-technical…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3807666" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1109/tpami.2026.3763604" target="_blank" rel="noopener">Reasoning Language Models: A Blueprint</a></h3>
+  <div class="meta">Maciej Besta, Julia Barth, Eric Schreiber, Ales Kubicek, et al.</div>
+  <div class="meta"><i>IEEE Transactions on Pattern Analysis and Machine Intelligence</i> · 2026-12-14 · 126 citas · vía OpenAlex</div>
+  <p class="tldr"><b>TL;DR · Semantic Scholar</b>This work demystifies RLM construction, democratizes advanced reasoning capabilities, and fosters innovation, aiming to mitigate the gap between &#34;rich AI&#34; and &#34;poor AI&#34; by lowering barriers to RLM design and experimentation.</p>
+  <details><summary>Resumen</summary>Reasoning language models (RLMs), also known as Large Reasoning Models (LRMs), such as OpenAI&#39;s o1 and o3, DeepSeek-R1, and Alibaba&#39;s QwQ, have redefined AI&#39;s problem-solving capabilities by extending large language models (LLMs) with advanced reasoning mechanisms. Yet, their high costs, proprietary nature, and complex architectures-uniquely combining reinforcement learning (RL), search heuristics, and LLMs-present…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2501.11223" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1109/tpami.2026.3763604" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1086/745464" target="_blank" rel="noopener">Does Artificial Intelligence Help or Hurt Gender Diversity?Evidence from Two Field Experiments on Recruitment in Tech</a></h3>
+  <div class="meta">Mallory Avery, Andreas Leibbrandt, Joe Vecci</div>
+  <div class="meta"><i>Journal of Labor Economics</i> · 2026-12-18 · 123 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The use of Artificial Intelligence (AI) in recruitment is rapidly increasing and drastically changing how people apply to jobs and how applications are reviewed. In this paper, we use two field experiments to study how AI recruitment tools can impact gender diversity in the male-dominated technology sector, both overall and separately for labor supply and demand. We find that the use of AI in recruitment changes the…</details>
+  <div class="links"><a href="https://www.econstor.eu/bitstream/10419/296085/1/cesifo1_wp10996.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1086/745464" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1162/coli.a.652" target="_blank" rel="noopener">What Is the Role of Small Models in the LLM Era?: A Survey</a></h3>
+  <div class="meta">Lihu Chen, Gael P. Varoquaux</div>
+  <div class="meta"><i>Computational Linguistics</i> · 2026-12-18 · 102 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Large Language Models (LLMs) have demonstrated remarkable capabilities in various reasoning tasks, which leads to the development of increasingly large models. However, scaling up model sizes results in significantly higher computational costs and energy consumption, which makes these models impractical for academic researchers and businesses with limited resources. At the same time, Small Models (SMs) are…</details>
+  <div class="links"><a href="https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1162/coli.a.652" target="_blank" rel="noopener">DOI</a></div>
+</article>
+  </div>
+  <h3 class="sub">Preprints y working papers <small>sin revisión por pares</small></h3><div class="grid">
+  <article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Artificial Intelligence</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.21203/rs.3.rs-11776741/v1" target="_blank" rel="noopener">Into the Unknown: Benchmarking AI agents on open scientific research problems</a></h3>
+  <div class="meta">Seungone Kim, Jiayi Geng, Young-Jun Lee, Bo Liu, et al.</div>
+  <div class="meta"><i>Research Square</i> · 2026-12-16 · 16 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Can AI agents carry out research on open scientific problems? We introduce Into the Unknown, a benchmark that provides an agent with a science paper along with a research direction to pursue and tasks it to write a follow-up paper. We work with scientists at US Department of Energy (DOE) national laboratories, who each contribute an unpublished follow-up direction from their own work together with the necessary…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2610.19159" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.21203/rs.3.rs-11776741/v1" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Mechanics of Materials</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.21203/rs.3.rs-11951206/v1" target="_blank" rel="noopener">Agentic AI Framework for Automated Finite Element Analysis: General Solid Mechanics and Composite Impact Damage</a></h3>
+  <div class="meta">Titu Ranjan Sarker, Muhammed Jawaad Zulqernine, Ling Yue, Shaowu Pan, et al.</div>
+  <div class="meta"><i>Research Square</i> · 2026-12-16 · 7 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Finite element analysis (FEA) is among the most important numerical approaches for solid mechanics. Challenges include a steep learning curve for beginners and potential false simulations due to incorrect definitions of key simulation components. We present AbaqusAgent and LVIAgent, two multi-agent frameworks grounded in large language models (LLMs) for general solid mechanics and domain-specific progressive damage…</details>
+  <div class="links"><a href="https://www.researchsquare.com/article/rs-11951206/v1.pdf?c=1797453647000" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.21203/rs.3.rs-11951206/v1" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">cs.CV</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31363v1" target="_blank" rel="noopener">Delta3R: Delta Memory for Streaming 3D Reconstruction</a></h3>
+  <div class="meta">Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, et al.</div>
+  <div class="meta"><i>arXiv cs.CV</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31363v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">cs.CV</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31362v1" target="_blank" rel="noopener">Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges</a></h3>
+  <div class="meta">Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, et al.</div>
+  <div class="meta"><i>arXiv cs.CV</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31362v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">cs.LG</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31361v1" target="_blank" rel="noopener">CaRP: Confidence and Reliability in Parsing</a></h3>
+  <div class="meta">Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey</div>
+  <div class="meta"><i>arXiv cs.LG</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination,…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31361v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article>
+  </div>
+  
+</section>
+
+<section id="medicas" style="--c:var(--medicas)">
+  <h2>Ciencias médicas y de la salud <small>17 trabajos</small></h2>
+  <div class="grid">
+  <article>
+  <div class="chips">
+    
+    <span class="chip">Drug Discovery</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1002/ange.8919170" target="_blank" rel="noopener">El Agente Estructural: An Artificially Intelligent Molecular Editor</a></h3>
+  <div class="meta">Changhyeok Choi, Yunheng Zou, M. Müller, Han Hao, et al.</div>
+  <div class="meta"><i>Angewandte Chemie</i> · 2026-12-15 · 25 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We present El Agente Estructural, a multimodal, natural-language-driven geometry-generation and manipulation agent for autonomous chemistry and molecular modeling. Unlike molecular generation or editing via generative models, Estructural mimics how human experts directly manipulate molecular systems in three dimensions by integrating a comprehensive set of domain-informed tools and vision-language models. This…</details>
+  <div class="links"><a href="https://doi.org/10.1002/ange.8919170" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Health Informatics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3873144" target="_blank" rel="noopener">PSYCHE: A Multi-faceted Patient Simulation Framework for Evaluation of Psychiatric Assessment Conversational Agents</a></h3>
+  <div class="meta">Jingoo Lee, Kyungho Lim, Young‐Chul Jung, Byung-Hoon Kim</div>
+  <div class="meta"><i>ACM Transactions on Computing for Healthcare</i> · 2026-12-18 · 21 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Recent advances in large language models (LLMs) have accelerated the development of conversational agents capable of generating human-like responses. Since psychiatric assessments typically involve complex conversational interactions between psychiatrists and patients, there is growing interest in developing LLM-based psychiatric assessment conversational agents (PACAs) that aim to simulate the role of psychiatrists…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2501.01594" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1145/3873144" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Cognitive Neuroscience</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1038/s41593-026-02526-3" target="_blank" rel="noopener">Generative causal testing bridges data-driven models and scientific theories in language neuroscience</a></h3>
+  <div class="meta">Richard J. Antonello, Chandan Singh, Shailee Jain, Aliyah R. Hsu, et al.</div>
+  <div class="meta"><i>Nature Neuroscience</i> · 2026-12-16 · 18 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Representations from large language models (LLMs) are highly effective at predicting BOLD functional magnetic resonance imaging responses to language stimuli. However, these representations are largely opaque-it is unclear what features of the language stimulus drive responses in each brain area. Here we present generative causal testing (GCT), a methodological framework that generates concise natural-language…</details>
+  <div class="links"><a href="https://www.nature.com/articles/s41593-026-02526-3.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1038/s41593-026-02526-3" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Cognitive Neuroscience</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1038/s41593-026-02494-8" target="_blank" rel="noopener">Characterizing brain network topography in children with precision neuroimaging</a></h3>
+  <div class="meta">Damion V. Demeter, Matthew Feigelis, Carolina Badke D’Andrea, Sana Ali, et al.</div>
+  <div class="meta"><i>Nature Neuroscience</i> · 2026-12-17 · 16 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>During childhood, human brain organization undergoes developmental changes that are both shared across individuals and specific to them. Characterizing individual-level functional brain organization during this period has been limited by challenges in obtaining sufficiently reliable neuroimaging data in pediatric samples. Here we use precision functional magnetic resonance imaging to map brain connectivity in 12…</details>
+  <div class="links"><a href="https://www.nature.com/articles/s41593-026-02494-8.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1038/s41593-026-02494-8" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Endocrine and Autonomic Systems</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1038/s41592-026-03394-2" target="_blank" rel="noopener">Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery</a></h3>
+  <div class="meta">Ismail A. Ahmed, Jing-Jing Liu, Sarah B. Winokur, Krystyna A. Gieniec, et al.</div>
+  <div class="meta"><i>Nature Methods</i> · 2026-12-16 · 15 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The neuropeptide oxytocin is critical for maternal physiology and social behavior and is thought to be dysregulated in several neuropsychiatric disorders. Despite the importance of oxytocin signaling, methods are lacking to activate oxytocin receptors with high spatiotemporal precision in the brain and peripheral mammalian tissues. Here we developed and validated caged analogs of oxytocin, which are stable and…</details>
+  <div class="links"><a href="https://www.nature.com/articles/s41592-026-03394-2.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1038/s41592-026-03394-2" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Oncology</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1038/s43018-026-01287-z" target="_blank" rel="noopener">Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity</a></h3>
+  <div class="meta">Chao Wang, Yingqin Hou, Jaroslav Žák, Qinheng Zheng, et al.</div>
+  <div class="meta"><i>Nature Cancer</i> · 2026-12-15 · 15 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Immune checkpoint blockade targeting T cell-intrinsic checkpoints CTLA-4 and PD-1 has transformed cancer treatment, yet many recipients with immunosuppressive tumor microenvironments (TMEs) fail to respond, suggesting additional checkpoints acting orthogonally. We discovered that T cells express only basal levels of the glycoimmune checkpoints Siglec-7 and -9 (Siglec-7/9) but acquire them from interacting myeloid…</details>
+  <div class="links"><a href="https://www.nature.com/articles/s43018-026-01287-z.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1038/s43018-026-01287-z" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Endocrinology, Diabetes and Metabolism</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1038/s43018-026-01294-0" target="_blank" rel="noopener">TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis</a></h3>
+  <div class="meta">Vera Tiedje, Pablo Sánchez Vela, Julie L. Yang, Brian R. Untch, et al.</div>
+  <div class="meta"><i>Nature Cancer</i> · 2026-12-16 · 14 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>BRAFV600E-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit. However, overall survival remains poor. ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH). Yet, the contribution of CH-mutant clones…</details>
+  <div class="links"><a href="https://www.nature.com/articles/s43018-026-01294-0.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1038/s43018-026-01294-0" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Surgery</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1038/s41551-026-01841-1" target="_blank" rel="noopener">Current validation practice undermines surgical AI development</a></h3>
+  <div class="meta">Annika Reinke, Z. Li, Minu Dietlinde Tizabi, Pascaline André, et al.</div>
+  <div class="meta"><i>Nature Biomedical Engineering</i> · 2026-12-16 · 14 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Surgical data science (SDS) is rapidly advancing, yet clinical adoption of artificial intelligence (AI) in surgery remains limited, with inadequate validation as an important contributing factor. Existing validation practices often neglect the temporal and hierarchical structure of intraoperative videos, yielding misleading or clinically irrelevant results. We introduce a comprehensive catalogue of validation…</details>
+  <div class="links"><a href="https://www.nature.com/articles/s41551-026-01841-1.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1038/s41551-026-01841-1" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip clin">Metaanálisis</span>
+    <span class="chip" title="MeSH">Aortic Valve</span><span class="chip" title="MeSH">Aortic Valve Stenosis</span><span class="chip" title="MeSH">Heart Valve Prosthesis Implantation</span>
+    
+  </div>
+  <h3><a href="https://europepmc.org/article/MED/41672766" target="_blank" rel="noopener">Updated 5-year outcomes of transcatheter versus surgical aortic valve replacement in patients with severe aortic stenosis at low- to intermediate-surgical risk: a systematic review</a></h3>
+  <div class="meta">Marin-Cuartas M, Kawczynski MJ, de Waha S, Kiefer P, et al.</div>
+  <div class="meta"><i>Heart (British Cardiac Society)</i> · 2026-12-14 · 14 citas · vía Europe PMC</div>
+  
+  <details><summary>Resumen</summary>Objectives The comparative long-term safety and efficacy of transcatheter aortic valve implantation (TAVI) versus surgical aortic valve replacement (SAVR) remains under continued investigation, particularly in patients at low- to intermediate-surgical risk. This study aims to synthesise and update contemporary long-term TAVI versus SAVR data. Methods This study comprised a systematic review and meta-analysis and…</details>
+  <div class="links"><a href="https://doi.org/10.1136/heartjnl-2025-327092" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip clin">Metaanálisis</span>
+    <span class="chip" title="MeSH">Brain Diseases</span><span class="chip" title="MeSH">Magnetic Resonance Imaging</span><span class="chip" title="MeSH">Electroencephalography</span>
+    
+  </div>
+  <h3><a href="https://europepmc.org/article/MED/41663195" target="_blank" rel="noopener">Combined EEG, aEEG and MRI biomarkers in the neonatal period to predict neurodevelopmental outcomes in infants with neonatal encephalopathy: a diagnostic test accuracy systematic review and Bayesian meta-analysis</a></h3>
+  <div class="meta">Biagioni T, Forrest CD, Bonezzi L, Webb L, et al.</div>
+  <div class="meta"><i>Archives of disease in childhood. Fetal and neonatal edition</i> · 2026-12-15 · 1 citas · vía Europe PMC</div>
+  
+  <details><summary>Resumen</summary>Objective To assess the predictive accuracy of early neurophysiological and neuroimaging biomarkers, alone and in combination, for adverse neurodevelopmental disorders in term-born infants with neonatal encephalopathy (NE). Design Systematic review and meta-analysis conducted in accordance with Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy guidelines. Eligible studies…</details>
+  <div class="links"><a href="https://doi.org/10.1136/archdischild-2025-329684" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip clin">Metaanálisis</span>
+    <span class="chip" title="MeSH">Aneurysm, Infected</span><span class="chip" title="MeSH">Intracranial Aneurysm</span><span class="chip" title="MeSH">Disease Management</span>
+    
+  </div>
+  <h3><a href="https://europepmc.org/article/MED/41571460" target="_blank" rel="noopener">Management of infectious intracranial aneurysms: a systematic review and network meta-analysis</a></h3>
+  <div class="meta">Petry INS, Ribeiro Gonçalves O, Reis de Oliveira R, Lobo K, et al.</div>
+  <div class="meta"><i>Journal of neurointerventional surgery</i> · 2026-12-18 · 1 citas · vía Europe PMC</div>
+  
+  <details><summary>Resumen</summary>Background Infectious intracranial aneurysms (IIAs) are highly morbid vascular lesions, and the comparative effectiveness of medical management (MM), surgery, and endovascular treatment (EVT) remains uncertain. Objective To perform a systematic review and network meta-analysis comparing the three main interventions for IIAs: MM, open surgery, and EVT. Methods A systematic review and frequentist network meta-analysis…</details>
+  <div class="links"><a href="https://doi.org/10.1136/jnis-2025-024848" target="_blank" rel="noopener">DOI</a></div>
+</article>
+  </div>
+  <h3 class="sub">Preprints y working papers <small>sin revisión por pares</small></h3><div class="grid">
+  <article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Emergency Medicine</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.64898/2026.12.11.26370282" target="_blank" rel="noopener">Frozen brain foundation model representations versus quantitative electroencephalography for predicting neurological outcome after cardiac arrest</a></h3>
+  <div class="meta">Peng Chan Huang</div>
+  <div class="meta"><i>medRxiv</i> · 2026-12-15 · 2 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Aim To determine whether frozen representations from a general-purpose brain foundation model, the Universal Brain Model (UBM), predict poor neurological outcome after cardiac arrest better than conventional quantitative electroencephalography (qEEG). Methods We analysed 1,020 comatose patients in the International Cardiac Arrest Research (I-CARE) EEG database using the PhysioNet Challenge 2023 partitions…</details>
+  <div class="links"><a href="https://www.medrxiv.org/content/medrxiv/early/2026/12/15/2026.12.11.26370282.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.11.26370282" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Genetics (clinical)</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.64898/2026.12.16.26370635" target="_blank" rel="noopener">Context-Aware Hematological Intelligence: III. Biological Signal and Dataset Integrity Bound the Discrimination of Thalassemia from Routine Blood Counts</a></h3>
+  <div class="meta">Aakash Adhya, Nilotpal Banerjee, Prathit Chatterjee</div>
+  <div class="meta"><i>medRxiv</i> · 2026-12-17 · 1 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The performance of conventional discriminant indices and machine learning (ML) models in thalassemia screening may vary with dataset composition, population characteristics, disease phenotype and data quality. While NHANES, used in the preceding parts of this series, lacks hemoglobin fractionation and globin genotyping, available public datasets are fragmented across independently curated cohorts. We examined five…</details>
+  <div class="links"><a href="https://www.medrxiv.org/content/medrxiv/early/2026/12/17/2026.12.16.26370635.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.16.26370635" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Neuroscience</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1" target="_blank" rel="noopener">Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management</a></h3>
+  <div class="meta">Eddins, A. C., Jung, K., Neal, M., Vaisberg, J., et al.</div>
+  <div class="meta"><i>bioRxiv</i> · 2026-12-18 · vía bioRxiv</div>
+  
+  <details><summary>Resumen</summary>This study combined simultaneous functional near-infrared spectroscopy (fNIRS), electroencephalography (EEG), and behavioral measures to compare deep neural network noise reduction with traditional noise reduction in a realistic, simulated cocktail-party environment. Twenty-nine experienced hearing aid users completed an 8-week crossover field trial in which the hearing aid devices were configured such that speech…</details>
+  <div class="links"><a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.16.774668" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Immunology</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773451v1" target="_blank" rel="noopener">Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury</a></h3>
+  <div class="meta">Sancho, D., MOYA-RUIZ, E., Galan, M., Nunez, V., et al.</div>
+  <div class="meta"><i>bioRxiv</i> · 2026-12-18 · vía bioRxiv</div>
+  
+  <details><summary>Resumen</summary>Anthracyclines can cause clinically relevant cardiac injury, yet the contribution and metabolic requirements of resident cardiac macrophages remain incompletely defined. Here, we investigated the impact of oxidative phosphorylation (OXPHOS) metabolism in cardiac macrophages using a mouse model of mitochondrial transcription factor A (Tfam) deletion in the Cx3cr1 lineage. Tfam deletion reduced mitochondrial DNA and…</details>
+  <div class="links"><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773451v1.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.11.773451" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Genetic and genomic medicine</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://www.medrxiv.org/content/10.64898/2026.12.15.26370563v1" target="_blank" rel="noopener">Consistent associations between rare exonic variant burden and child development and cognition in African and European populations</a></h3>
+  <div class="meta">O&#39;Hare, M. A., Wootton, O., Shadwell, R., Donald, K. A., et al.</div>
+  <div class="meta"><i>medRxiv</i> · 2026-12-18 · vía medRxiv</div>
+  
+  <details><summary>Resumen</summary>Child development is shaped by genetic and environmental factors, whose contributions can be difficult to disentangle. Although rare genetic variants contribute to general cognitive development in European-ancestry cohorts, their role in African populations and in populations living in adverse environmental contexts remain underexplored. Here, we examined associations between damaging rare exonic variant burden…</details>
+  <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.15.26370563v1.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.15.26370563" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Health informatics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1" target="_blank" rel="noopener">CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records</a></h3>
+  <div class="meta">Rouhollahi, A., Homaei, A., Zancanaro, E., Masoumi, S., et al.</div>
+  <div class="meta"><i>medRxiv</i> · 2026-12-18 · vía medRxiv</div>
+  
+  <details><summary>Resumen</summary>Background. Extracting information from longitudinal electronic health records (EHRs) remains challenging. Conventional retrieval relies on fixed-size text chunks, while large language models (LLMs) repeatedly reprocess extensive documentation at substantial cost. We developed CueCut, a non-generative retriever that converts clinical narratives into structured, dated events for repeated retrieval without generative…</details>
+  <div class="links"><a href="https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1.full.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.64898/2026.12.16.26369860" target="_blank" rel="noopener">DOI</a></div>
+</article>
+  </div>
+  
+</section>
+
+<section id="sociales" style="--c:var(--sociales)">
+  <h2>Ciencias sociales <small>13 trabajos</small></h2>
+  <div class="grid">
+  <article>
+  <div class="chips">
+    
+    <span class="chip">Economics and Econometrics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1111/1540-6229.70088" target="_blank" rel="noopener">The global housing affordability crisis: Policy options and strategies</a></h3>
+  <div class="meta">Albert Sáiz</div>
+  <div class="meta"><i>Real Estate Economics</i> · 2026-12-19 · 80 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Housing costs have been rising faster than incomes in many parts of the world. This essay develops an analytical framework for evaluating housing affordability policies. I first argue that the objectives pursued by governments and the public—such as maximizing the number of affordable units, promoting income mixing, securing well‐located sites, reducing emissions, and protecting incumbent residents—frequently…</details>
+  <div class="links"><a href="https://www.econstor.eu/bitstream/10419/283421/1/1869513053.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1111/1540-6229.70088" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Finance</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.4171/jems/1841" target="_blank" rel="noopener">Viscosity solutions for HJB equations on the process space</a></h3>
+  <div class="meta">Jianjun Zhou, Nizar Touzi, Jianfeng Zhang</div>
+  <div class="meta"><i>Journal of the European Mathematical Society</i> · 2026-12-17 · 35 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We investigate a path dependent optimal control problem on the process space with both drift and volatility controls, with possibly degenerate volatility. The dynamic value function is characterized by a fully nonlinear second order path dependent HJB equation on the process space, which is by nature infinite-dimensional. In particular, our model covers mean field control problems with common noise as a special…</details>
+  <div class="links"><a href="https://doi.org/10.4171/jems/1841" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Economics and Econometrics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1016/j.jpubeco.2026.105845" target="_blank" rel="noopener">Lost in information: National implementation of global tax agreements</a></h3>
+  <div class="meta">Annette Alstadsæter, Elisa Casi-Eberhard, Jakob Miethe, Barbara Stage</div>
+  <div class="meta"><i>Journal of Public Economics</i> · 2026-12-18 · 31 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>In a major international coordination effort, over 100 countries adopted the Common Reporting Standard (CRS), committing to the automatic exchange of information on foreign financial assets held by their residents. We examine how differences in national CRS implementation, where information is collected, and in tax authority capacity, where information is used, shape its effectiveness. Using novel data on…</details>
+  <div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0047272726002811/pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1016/j.jpubeco.2026.105845" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Urban Studies</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.23987/sts.143627" target="_blank" rel="noopener">Infrastructural Participation in Digital Societies: Challenges and Alternatives</a></h3>
+  <div class="meta">Noortje Marres, Brit Ross Winthereik, Gloria González Fuster, Tanja Schneider, et al.</div>
+  <div class="meta"><i>Science &amp; Technology Studies</i> · 2026-12-15 · 29 citas · vía OpenAlex</div>
+  <p class="tldr"><b>TL;DR · Semantic Scholar</b>This article introduces the concept of ‘infrastructural participation’ to evaluate this phenomenon and investigates empirical instances of it in four topical areas: automated vehicles, digital education, citizen science and data protection.</p>
+  <details><summary>Resumen</summary>User and citizen participation in the form of micro-actions scripted by digital systems has become indispensable to the functioning of government and society. In this article, we introduce the concept of ‘infrastructural participation’ to evaluate this phenomenon and investigate empirical instances of it in four topical areas: automated vehicles, digital education, citizen science and data protection. We formulate…</details>
+  <div class="links"><a href="https://sciencetechnologystudies.journal.fi/article/download/143627/104569" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.23987/sts.143627" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Sociology and Political Science</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.5206/fpq/2018.4.6232" target="_blank" rel="noopener">“Prediscursive Epistemic Injury”: Recognizing Another Form of Epistemic Injustice?</a></h3>
+  <div class="meta">Andrea Lobb</div>
+  <div class="meta"><i>Feminist Philosophy Quarterly</i> · 2026-12-17 · 23 citas · 9 en OpenCitations · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>This article revisits Miranda Fricker’s Epistemic Injustice (2007) through one specific aspect of Axel Honneth’s recognition theory. Taking a first cue from Honneth’s critique of the limitations of the “language-theoretic framework” in Habermas’ discourse ethics, it floats the idea that the two categories of Fricker’s groundbreaking analysis—testimonial and hermeneutical injustice—likewise lean towards a…</details>
+  <div class="links"><a href="https://ojs.lib.uwo.ca/index.php/fpq/article/download/6232/4989" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.5206/fpq/2018.4.6232" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Sociology and Political Science</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3859410" target="_blank" rel="noopener">&#34;A Party That Never Stops&#34;: Returnable Settings and Controllable Presence in Young People&#39;s Third Places on Discord</a></h3>
+  <div class="meta">JaeWon Kim, Thea Klein-Balajee, Ryan Kelly, Alexis Hiniker</div>
+  <div class="meta"><i>Proceedings of the ACM on Human-Computer Interaction</i> · 2026-12-17 · 20 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Third places-informal settings where relationships grow through repeated casual contact-are increasingly inaccessible to young people. Prior work shows that virtual third places exist, but little is known about how persistent settings and control over participation work together as relationships form. We interviewed 25 active Discord users ages 15-24 who had reported forming at least one friendship on the platform.…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3859410" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Management Science and Operations Research</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1287/opre.2024.1390" target="_blank" rel="noopener">Online Mechanism Design with Predictions: Maximizing Revenue from a Dynamic Set of Buyers</a></h3>
+  <div class="meta">Eric Balkanski, Vasilis Gkatzelis, Xizhi Tan, Cherlin Zhu</div>
+  <div class="meta"><i>Operations Research</i> · 2026-12-16 · 20 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>In the framework of “algorithms with predictions”, algorithms are augmented with a machine-learned prediction and the goal is to obtain improved guarantees when the prediction is correct (consistency), while simultaneously guaranteeing some worst-case bounds when the prediction is arbitrarily wrong (robustness). The majority of the work on this framework has focused on online algorithms with predictions regarding…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2310.02879" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1287/opre.2024.1390" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Economics and Econometrics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1086/745387" target="_blank" rel="noopener">College Application Mistakes and the Design of Information Policies at Scale</a></h3>
+  <div class="meta">Tomás Larroucau, Ignacio Ríos, Anaïs Fabre, Christopher A. Neilson</div>
+  <div class="meta"><i>Journal of Political Economy</i> · 2026-12-16 · 18 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>We examine whether large-scale information interventions can improve college application outcomes in a centralized admissions system. Using nationwide surveys from Chile, we document widespread information frictions and frequent application mistakes, such as omitting attainable preferred programs or failing to include safety options. To address these frictions, we partnered with the Ministry of Education to…</details>
+  <div class="links"><a href="https://doi.org/10.1086/745387" target="_blank" rel="noopener">DOI</a></div>
+</article>
+  </div>
+  <h3 class="sub">Preprints y working papers <small>sin revisión por pares</small></h3><div class="grid">
+  <article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Library and Information Sciences</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.31219/osf.io/3r8hb_v3" target="_blank" rel="noopener">Open Research: Examples of good practice, and resources across disciplines (2027 edition)</a></h3>
+  <div class="meta">Emily Kate Farran, Priya Silverstein, Aminath A. Ameen, Iliana Misheva, et al.</div>
+  <div class="meta"><i>OSF Preprints (OSF Preprints)</i> · 2026-12-16 · 9 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Open research is best described as “an umbrella term used to refer to the concepts of openness, transparency, rigor, reproducibility, replicability, and accumulation of knowledge” (Crüwell et al., 2019, p. 3). Although a lot of open research practices have commonly been discussed under the term “open science”, open research applies to all disciplines. If the concept of open research is new to you, it might be…</details>
+  <div class="links"><a href="http://osf.io/3r8hb/" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.31219/osf.io/3r8hb_v3" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">Political Science and International Relations</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.31219/osf.io/37t5d" target="_blank" rel="noopener">Tier Four: Constitutional Non-Compliance</a></h3>
+  <div class="meta">Christopher Armitage</div>
+  <div class="meta"><i>OSF Preprints (OSF Preprints)</i> · 2026-12-16 · 3 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>In April 2019, the Ninth Circuit upheld California’s California Values Act against the federal government’s challenge in United States v. California, ruling unanimously that state law enforcement officers cannot be required to assist federal immigration enforcement, that the state’s prohibition on local and state cooperation with Immigration and Customs Enforcement operated within the Tenth Amendment’s…</details>
+  <div class="links"><a href="https://zenodo.org/records/24202925/files/Tier-Four-Constitutional-Non-Compliance.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.31219/osf.io/37t5d" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">econ.TH</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31339v1" target="_blank" rel="noopener">Tariff Propagation and Strategic Trade Policy in Multimarket Networks</a></h3>
+  <div class="meta">Alba Ochoa, Norma Olaizola</div>
+  <div class="meta"><i>arXiv econ.TH</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>We study how tariffs propagate across interconnected markets when firms compete in several destinations and their production costs depend on total output. Market participation is represented as a bipartite network of firms and markets, and a tariff on a single firm--market link affects quantities across the entire network through two channels: competition within markets and cost linkages across markets. With linear…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31339v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">econ.EM</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31299v1" target="_blank" rel="noopener">Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences</a></h3>
+  <div class="meta">Philipp Bach, Victor Chernozhukov, Sven Klaassen, Jannis Kueck, et al.</div>
+  <div class="meta"><i>arXiv econ.EM</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>Unobserved confounding threatens the credibility of causal results from observational studies. Sensitivity analysis quantifies the possible bias under explicit restrictions on the strength of the confounding. In this paper, we address two challenges that existing approaches face in complex causal settings. First, the definition and interpretation of the sensitivity parameters depend on the causal model and on the…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31299v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article><article>
+  <div class="chips">
+    <span class="chip pre">Preprint</span>
+    <span class="chip">cs.MA</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.31238v1" target="_blank" rel="noopener">Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them</a></h3>
+  <div class="meta">Toan Thang Nguyen, Daniel Chung, Duc Tran Trung, Doanh Nguyen-Ngoc</div>
+  <div class="meta"><i>arXiv cs.MA</i> · 2026-12-18 · vía arXiv</div>
+  
+  <details><summary>Resumen</summary>Swap stations for electric motorbikes publish how many charged batteries each cabinet holds, but the display reaches riders with a delay. Riders acting on the same old display can empty the cabinets it shows as full. An app could instead learn the wait at each cabinet from the waits that riders actually meet. We study such an app with an agent based model of riders and swap cabinets on a district road network in…</details>
+  <div class="links"><a href="https://arxiv.org/pdf/2612.31238v1" target="_blank" rel="noopener">PDF abierto</a></div>
+</article>
+  </div>
+  
+</section>
+
+<section id="humanidades" style="--c:var(--humanidades)">
+  <h2>Humanidades y artes <small>8 trabajos</small></h2>
+  <div class="grid">
+  <article>
+  <div class="chips">
+    
+    <span class="chip">Language and Linguistics</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.26529/cepsj.1906" target="_blank" rel="noopener">In Search of Authentic and Adapted Literary Texts in Textbooks for Young Learners of English as a Foreign Language</a></h3>
+  <div class="meta">Ivana Milković, Ivana Cindrić, Diana Cvitanović</div>
+  <div class="meta"><i>Center for Educational Policy Studies Journal</i> · 2026-12-17 · 3 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>In Croatia, textbooks play a crucial role in shaping the linguistic and communicative competencies of young English as a Foreign Language learners. Incorporating authentic and adapted literary texts in textbooks is essential for enhancing language development. Authentic literary texts mirror real-world language use, providing learners with genuine language encounters in various contexts. Adapted literary texts, on…</details>
+  <div class="links"><a href="https://www.cepsj.si/index.php/cepsj/article/download/1906/810" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.26529/cepsj.1906" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Museology</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3843237" target="_blank" rel="noopener">Design and Evaluation of an AI-mediated Visual Co-creation System for Participatory Cultural Heritage in Museums</a></h3>
+  <div class="meta">Bolun Zhang, Lingyan Guo, Han Cheng, Da Sun</div>
+  <div class="meta"><i>Journal on Computing and Cultural Heritage</i> · 2026-12-17 · 2 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>In response to the limited participatory and experiential depth of traditional display-based museums, this study explores how AI can mediate more meaningful cultural engagement. It adopts a 3-phase research pathway—Co-design, Co-creation, and Evaluation—to reimagine how AI can support participatory cultural heritage experiences. Through Co-design workshops with museum professionals, designers, and visitors, we…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3843237" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Museology</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1145/3856306" target="_blank" rel="noopener">Reframing Museum Intelligence: A Survey of Large Language Models in Museums</a></h3>
+  <div class="meta">Fan Bu, Zhan Li, Yu Jiang, Ziyao Liu</div>
+  <div class="meta"><i>Journal on Computing and Cultural Heritage</i> · 2026-12-17 · 2 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Large language models (LLMs) have recently emerged as a transformative technology for museums, enabling a shift from static content delivery toward interactive and intelligent systems. However, existing studies and deployments remain fragmented, with a lack of systematic analysis of how LLM capabilities align with the unique goals, constraints, and values of museum contexts. This gap motivates the need for a unified…</details>
+  <div class="links"><a href="https://doi.org/10.1145/3856306" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Philosophy</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1515/sats-2026-0010" target="_blank" rel="noopener">Rest as Telos: Schopenhauer’s Pendulum and the Meaning of Life</a></h3>
+  <div class="meta">Aleksandar Fatić</div>
+  <div class="meta"><i>SATS</i> · 2026-12-18 · 1 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Schopenhauer described human existence as an oscillation between the pain of striving and the emptiness of attainment. His metaphysics of the will has lost its hold, and his claim that desire is suffering is false. One element of his diagnosis survives: where the meaning of an activity lies in the state it aims at, or in its own continuation, its significance is displaced into a state the activity does not occupy,…</details>
+  <div class="links"><a href="https://philpapers.org/archive/FATRAT.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1515/sats-2026-0010" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Music</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.26529/cepsj.1923" target="_blank" rel="noopener">Radio Plays for Babies: Inspiration for Music Didactic Units in the Early Period</a></h3>
+  <div class="meta">Katarina Zadnik, Petra Brdnik Juhart, Lia Katarina Kompan Erzar</div>
+  <div class="meta"><i>Center for Educational Policy Studies Journal</i> · 2026-12-17 · 1 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>The present study was carried out as part of the project Radio Plays for Babies: The Role of Aesthetic Experience in Shaping Healthy Social Relationships, in collaboration with four members of the University of Ljubljana (the Academy of Theatre, Radio, Film and Television, the Academy of Music, the Faculty of Education, and the Faculty of Theology) and collaborating partners (the Amarilis Music School, the public…</details>
+  <div class="links"><a href="https://doi.org/10.26529/cepsj.1923" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Philosophy</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1080/00048402.2026.2764772" target="_blank" rel="noopener">A Posteriori Russellian Physicalism, Revealed</a></h3>
+  <div class="meta">Marcelino Botin</div>
+  <div class="meta"><i>Australasian Journal of Philosophy</i> · 2026-12-17 · 1 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>Physicalism is an attractive ontological view. Revelation, the thesis that phenomenal concepts reveal the essence of phenomenal properties, is an attractive view of phenomenal concepts. I argue that neither orthodox Russellian nor type-B physicalism can reconcile physicalism with revelation. I then introduce a new view, a posteriori Russellian physicalism, and show that it can succeed where they fail.</details>
+  <div class="links"><a href="https://philpapers.org/archive/BOTAPR-2.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1080/00048402.2026.2764772" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Philosophy</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1007/s11229-026-05919-w" target="_blank" rel="noopener">Trust from mistrust: How mistrust can turn gullibility into rational trust</a></h3>
+  <div class="meta">Mark Alfano, Steven Bland, Michał Klincewicz, Robert Malcolm Ross</div>
+  <div class="meta"><i>Synthese</i> · 2026-12-16 · 1 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>In this paper, we explore the social dynamics of trust, mistrust, trustingness, and trustworthiness in communal settings. In a well-functioning group or institution, especially a group dedicated to inquiry (e.g. scientists, journalists), systematic mistrust by enough people ensures that the outputs of group inquiry are trustworthy, which in turn means that default trustingness – even gullibility – outside of one’s…</details>
+  <div class="links"><a href="https://link.springer.com/content/pdf/10.1007/s11229-026-05919-w.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1007/s11229-026-05919-w" target="_blank" rel="noopener">DOI</a></div>
+</article><article>
+  <div class="chips">
+    
+    <span class="chip">Philosophy</span>
+    <span class="chip oa">Acceso abierto</span>
+  </div>
+  <h3><a href="https://doi.org/10.1515/mp-2026-0050" target="_blank" rel="noopener">Distinction, Persistence, Ordering: On Why Absolute Nothing was Never a Candidate</a></h3>
+  <div class="meta">Nikita Sergeyevich Shchevyev</div>
+  <div class="meta"><i>Metaphysica</i> · 2026-12-16 · 1 citas · vía OpenAlex</div>
+  
+  <details><summary>Resumen</summary>This paper dissolves “why is there something rather than nothing?” by arguing that absolute nothing was never a coherent candidate state of affairs. Both limiting poles – absolute nothing and absolute everything – collapse under the condition that any candidate must be distinguishable as a state of affairs, though through different failure modes. What survives is not “something” victorious over “nothing” but a…</details>
+  <div class="links"><a href="https://philpapers.org/archive/SHCDPO-2.pdf" target="_blank" rel="noopener">PDF abierto</a><a href="https://doi.org/10.1515/mp-2026-0050" target="_blank" rel="noopener">DOI</a></div>
+</article>
+  </div>
+  
+  
+</section>
+
+</main>
+<footer class="wrap">
+  Descubrimiento: <a href="https://openalex.org">OpenAlex</a> (CC0), <a href="https://arxiv.org">arXiv</a>, <a href="https://europepmc.org">Europe PMC</a> (PubMed), <a href="https://www.biorxiv.org">bioRxiv</a> y <a href="https://www.medrxiv.org">medRxiv</a>.
+  Enriquecimiento: <a href="https://www.semanticscholar.org">Semantic Scholar</a> (TL;DR), <a href="https://unpaywall.org">Unpaywall</a> (PDF abierto), <a href="https://opencitations.net">OpenCitations</a> (citas abiertas) y <a href="https://www.crossref.org">Crossref</a> (metadatos).
+  <br><a href="../digest.md">Versión Markdown de esta edición</a>.
+  Clasificación: fields de OpenAlex mapeados a OCDE FORD 2015 (Educación incluida en Ciencias sociales).
+  <br>Ediciones anteriores: <a href="../archive/2026-12-21.html">2026-12-21</a> · <a href="../archive/2026-12-15.html">2026-12-15</a> · <a href="../archive/2026-12-07.html">2026-12-07</a>
+  <h2 class="aviso">Aviso</h2>
+  <p>Nada de este contenido me pertenece. Los artículos, resúmenes y metadatos son de sus autores y editoriales. Este sitio solo enlaza a las fuentes originales, no aloja PDFs y no tiene fines comerciales.</p>
+  <p>Proyecto open source (MIT) de Karen Salazar, construido con ayuda de Claude (Anthropic) · generado con GitHub Actions + Pages.</p>
+</footer>
+<script>{const q=document.getElementById('q');q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();for(const a of document.querySelectorAll('article'))a.hidden=t&&!a.textContent.toLowerCase().includes(t)})}</script>
+</body>
+</html>

@@ -1,225 +1,229 @@
-# Digest científico semanal · 2026-12-08 – 2026-12-15
+# Digest científico semanal · 2026-12-14 – 2026-12-21
 
-64 trabajos en 5 áreas OCDE FORD. Fuentes: OpenAlex, arXiv, bioRxiv, medRxiv.
+65 trabajos en 5 áreas OCDE FORD. Fuentes: Europe PMC, OpenAlex, arXiv, bioRxiv, medRxiv.
 
 
 ## Ciencias naturales y exactas (14)
 
-- **[Gaia Data Release 4. Content and properties](https://doi.org/10.1051/0004-6361/202663679)**  
-  A. G. A. Brown, Antonella Vallenari, J. Sahlmann, Jos H. J. de Bruijne, et al. · *Astronomy and Astrophysics* · 2026-12-09 · citas: 105 · [PDF](https://www.aanda.org/10.1051/0004-6361/202663679/pdf)
+- **[Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators](https://doi.org/10.1126/science.adw7532)**  
+  Fan Xu, Zheng Sun, Jiayi Li, Ce Zheng, et al. · *Science* · 2026-12-17 · citas: 194 · [PDF](https://arxiv.org/pdf/2504.06972)
 
-- **[Detectable small primordial black holes as dark matter](https://doi.org/10.1103/zqyr-tnpj)**  
-  Gia Dvali, Michael Zantedeschi, Sebastian Zell · *Physical Review D* · 2026-12-08 · citas: 60 · [PDF](https://arxiv.org/pdf/2503.21740)
+- **[Dark matter at the kinematic edge: Interpreting the 248 keV LZ nuclear-recoil candidate](https://doi.org/10.1103/tnvr-r2bn)**  
+  Mattia Di Mauro · *Physical Review D* · 2026-12-17 · citas: 115 · [PDF](https://arxiv.org/pdf/2609.02608)
 
-- **[JWST’s GLIMPSE: an overview of the deepest probe of early galaxy formation and cosmic reionization](https://doi.org/10.33232/001c.175700)**  
-  Hakim Atek, John Chisholm, Vasily Kokorev, Ryan Endsley, et al. · *The Open Journal of Astrophysics* · 2026-12-08 · citas: 58
+- **[Dark Energy Survey year 6 results: Cosmological constraints from cosmic shear](https://doi.org/10.1103/fppy-s1pb)**  
+  Timothy M. C. Abbott, Michel Aguena, A. Alarcon, O. Alves, et al. · *Physical Review D* · 2026-12-17 · citas: 100 · [PDF](https://arxiv.org/pdf/2602.10065)
 
-- **[The Inert Doublet Model of Dark Matter and the LUX-ZEPLIN High-Recoil Event](https://doi.org/10.1088/0256-307x/44/1/010206)**  
-  Lei Wang, Yang Xiao · *Chinese Physics Letters* · 2026-12-14 · citas: 56 · [PDF](https://iopscience.iop.org/article/10.1088/0256-307X/44/1/010206/pdf)
+- **[The matrix $\mathbf{A}_{2}$ conjecture fails](https://doi.org/10.1007/s00222-026-01466-w)**  
+  Komla Domelevo, Stefanie Petermichl, Sergei Treil, Alexander Volberg · *Inventiones mathematicae* · 2026-12-15 · citas: 51 · [PDF](https://link.springer.com/content/pdf/10.1007/s00222-026-01466-w.pdf)
 
-- **[LZ nuclear recoil event from inelastic singlet-doublet scalar dark matter](https://doi.org/10.1103/63br-dltl)**  
-  Disha Bandyopadhyay, Debasish Borah, Pankaj Borah · *Physical Review D* · 2026-12-11 · citas: 50 · [PDF](https://arxiv.org/pdf/2609.07451)
+- **[Opposite-mirror-parity scattering as the origin of superconductivity in strained bilayer nickelates](https://doi.org/10.1103/vpms-wrpg)**  
+  Congcong Le, Jun Zhan, Xianxin Wu, Jiangping Hu · *Physical review. B./Physical review. B* · 2026-12-17 · citas: 49 · [PDF](https://arxiv.org/pdf/2501.14665)
 
-- **[SAPPHIRES: Extremely Metal-poor Galaxy Candidates with 12 + log(O/H) < 7.0 at z ∼ 5–7 from Deep JWST/NIRCam Grism Observations](https://doi.org/10.3847/1538-4357/aebf8a)**  
-  Tiger Yu-Yang Hsiao, Fengwu Sun, Xiaojing Lin, Dan Coe, et al. · *The Astrophysical Journal* · 2026-12-09 · citas: 50 · [PDF](https://iopscience.iop.org/article/10.3847/1538-4357/aebf8a/pdf)
+- **[Locality of Quantum Theory Does Not Require Complex Numbers](https://doi.org/10.1103/s5z8-5v7x)**  
+  Timothée Hoffreumon, Mischa Prebin Woods · *Physical Review Letters* · 2026-12-18 · citas: 44 · [PDF](https://arxiv.org/pdf/2504.02808)
 
-- **[Minimum Volume Conformal Sets for Multivariate Regression](https://doi.org/10.1080/01621459.2026.2692078)**  
-  Sacha Braun, Liviu Aolaritei, Michael I. Jordan, Francis Bach · *Journal of the American Statistical Association* · 2026-12-09 · citas: 42 · [PDF](https://arxiv.org/pdf/2503.19068)
+- **[Warped extra dimensional inelastic dark matter candidate for the LZ 248 keV event](https://doi.org/10.1103/ht19-gkdh)**  
+  Vincent S. H. Lee, Lisa Randall · *Physical Review Letters* · 2026-12-18 · citas: 43 · [PDF](https://arxiv.org/pdf/2609.09136)
 
-- **[Bouncing Singularities in the Schwarzschild Geometry: A Geometric Origin of the Quasinormal Mode Convergence Region](https://doi.org/10.1103/t72y-3nnp)**  
-  Paolo Arnaudo, Benjamin Withers · *Physical Review Letters* · 2026-12-09 · citas: 39 · [PDF](https://arxiv.org/pdf/2605.16489)
+- **[Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory](https://doi.org/10.1103/lhpb-v7q7)**  
+  Gert Aarts, Diaa Eddin Habibi, Andreas Ipp, David I. Müller, et al. · *Physical Review Letters* · 2026-12-18 · citas: 37
 
-- **[ATLAS: Autonomous Transition-state Localization via Agentic Simulation](https://doi.org/10.21203/rs.3.rs-12075283/v1)** `Preprint`  
-  Bryan R. Goldsmith, Varun Madhavan, Ankit Mathanker, Dean M. Sweeney, et al. · *Research Square* · 2026-12-14 · citas: 5 · [PDF](https://arxiv.org/pdf/2605.14154)
+- **[The Static Weak Field of Regge Calculus on the D4 Lattice: Exact Linear Solution and Second-Order Operator Tests](https://doi.org/10.20944/preprints202612.1513.v1)** `Preprint`  
+  Raghu Kulkarni · *Preprints.org* · 2026-12-15 · citas: 8
 
-- **[Epithelial stem cells spatiotemporally orchestrate fibroblast remodeling and glial-axonal homing in tissue repair](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1)** `Preprint`  
-  Bonny, A. R., Castellanos, J. G., Babakhodjaeva, R., Thompson, E. A., et al. · *bioRxiv* · 2026-12-12 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.10.772980v1.full.pdf)
+- **[Programmable Color and Optical Function in Engineered Living Materials](https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1)** `Preprint`  
+  Blanch Asensio, M., Munoz-Guamuro, G., Muhovic, B., Duong, C. N., et al. · *bioRxiv* · 2026-12-18 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.17.774826v1.full.pdf)
 
-- **[Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1)** `Preprint`  
-  King, G. A., Perry, N. S., Conner, D. J., Young, J. M., et al. · *bioRxiv* · 2026-12-12 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.11.773402v1.full.pdf)
+- **[CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses](https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1)** `Preprint`  
+  Fitzpatrick, A. H., Rupnik, A., Crispie, F., Keaveney, S., et al. · *bioRxiv* · 2026-12-18 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.16.774617v1.full.pdf)
 
-- **[A Two-parameter Mean Velocity Profile in Stably Stratified Atmospheric Boundary Layers Based on Lie Group Analysis](https://arxiv.org/abs/2612.22963v1)** `Preprint`  
-  Xin Shao, Ning Zhang, Jianning Sun, Chaoxun Hang, et al. · *arXiv physics.ao-ph* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22963v1)
+- **[Stasis in the string landscape](https://arxiv.org/abs/2612.31355v1)** `Preprint`  
+  Muthusamy Rajaguru, Flavio Tonioni · *arXiv hep-th* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31355v1)
 
-- **[A composite worldsheet axion in holographic QCD](https://arxiv.org/abs/2612.22961v1)** `Preprint`  
-  Edwan Préau · *arXiv hep-th* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22961v1)
+- **[Bypassing slow metastable relaxation by shaping quantum fluctuations](https://arxiv.org/abs/2612.31354v1)** `Preprint`  
+  Kilian Seibold, Sayak Ray · *arXiv quant-ph* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31354v1)
 
-- **[Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](https://arxiv.org/abs/2612.22960v1)** `Preprint`  
-  Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam · *arXiv cs.LG* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22960v1)
+- **[The generalized Landau paradigm for quasi-local algebras](https://arxiv.org/abs/2612.31353v1)** `Preprint`  
+  Corey Jones · *arXiv math-ph* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31353v1)
 
 
 
 ## Ingeniería y tecnología (13)
 
-- **[A Survey on Personalized Large Language Models](https://doi.org/10.1145/3872265)**  
-  Jiahong Liu, Zexuan Qiu, Zhongyang Li, Quanyu Dai, et al. · *ACM Computing Surveys* · 2026-12-09 · citas: 175 · [PDF](https://dl.acm.org/doi/pdf/10.1145/3872265?download=true)  
-  > Recent advances in Personalized Large Language Models are organized according to where personalization is primarily introduced into the LLM pipeline: the input, model, or objective level.
+- **[Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation](https://doi.org/10.1145/3874850)**  
+  Zhenqian Shen, Yongqi Zhang, Lanning Wei, Huan Qi Zhao, et al. · *ACM Computing Surveys* · 2026-12-17 · citas: 638  
+  > A unified formulation and conceptual analysis is provided, organizing AutoML around configurable solution spaces, optimization procedures, evaluation feedback and resource constraints, which expand AutoML from model-centric configuration toward the optimization of complete AI and research workflows.
 
-- **[In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics](https://doi.org/10.1145/3731567)**  
-  Bas van Stein, Diederick Vermetten, Thomas Bäck · *ACM Transactions on Evolutionary Learning and Optimization* · 2026-12-14 · citas: 73 (OpenCitations: 16)  
-  > A novel hybrid approach, LLaMEA-HPO, is presented, which integrates the open source LLaMEA (Large Language Model Evolutionary Algorithm) framework with a Hyper-Parameter Optimization (HPO) procedure in the loop, to improve the efficiency and effectiveness of LLM-based code generation.
+- **[Large Language Model-Based Agents for Software Engineering: A Survey](https://doi.org/10.1145/3796507)**  
+  Liu Jun-wei, Kaixin Wang, Yixuan Chen, Xin Peng, et al. · *ACM Transactions on Software Engineering and Methodology* · 2026-12-16 · citas: 381
 
-- **[FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening](https://doi.org/10.1109/tpami.2026.3762017)**  
-  Yan Luo, Muhammad Osama Khan, Yu Tian, Zehao Dou, et al. · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · 2026-12-10 · citas: 47 · [PDF](https://arxiv.org/pdf/2310.02492)  
-  > This study conducts a comprehensive study on the fairness of 3D medical imaging models across multiple protected attributes and proposes a novel fair identity scaling (FIS) method that improves both overall performance and fairness, outperforming various state-of-the-art fairness methods.
+- **[A Systematic Literature Review on Large Language Models for Automated Program Repair](https://doi.org/10.1145/3799693)**  
+  Quanjun Zhang, Chunrong Fang, Yang Xie, Yuxiang Ma, et al. · *ACM Transactions on Software Engineering and Methodology* · 2026-12-16 · citas: 213  
+  > This work provides the first systematic literature review to summarize the applications of LLMs in APR between 2020 and 2025 and provides a systematic overview of the research landscape to the APR community, helping researchers gain a comprehensive understanding of achievements and promote future research.
 
-- **[DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI](https://doi.org/10.1145/3856326)**  
-  Xiaochen Ma, Hao Liang, Zhou Liu, Zhen Hao Wong, et al. · *Proceedings of the ACM on Management of Data* · 2026-12-10 · citas: 41 · [PDF](https://dl.acm.org/doi/pdf/10.1145/3856326?download=true)
+- **[LLM4SR: A Survey on Large Language Models for Scientific Research](https://doi.org/10.1145/3873141)**  
+  Ziming Luo, Zonglin Yang, Zheng Xu, Wei Yang, et al. · *ACM Computing Surveys* · 2026-12-17 · citas: 167  
+  > Comparisons identify research directions for integrating LLMs into scientific workflows with domain-appropriate validation and explicit human responsibilities by distinguishing task-level performance from evidence of scientific validity.
 
-- **[ProAgent: Harnessing On-Demand Sensory Contexts for Proactive Agent Systems in the Wild](https://doi.org/10.1145/3857994)**  
-  Bufang Yang, Lilin Xu, Liekang Zeng, Yunqi Guo, et al. · *Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies* · 2026-12-11 · citas: 36
+- **[Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents](https://doi.org/10.1145/3807666)**  
+  Yuyou Gan, Yi Yang, Z W, Ping He, et al. · *ACM Transactions on Software Engineering and Methodology* · 2026-12-16 · citas: 136  
+  > This survey systematizes the threat landscape for LLM-based agents from a software engineering perspective and proposes a taxonomy organized by threat sources and their impacts across the software lifecycle, explicitly capturing cross-module and cross-stage attack surfaces.
 
-- **[Correlated noise mechanisms for differentially private learning: a tutorial on mathematical foundations and practical aspects](https://doi.org/10.1108/ftsec-08-2025-0052)**  
-  Krishna Pillutla, Jalaj Upadhyay, Christopher A. Choquette-Choo, Krishnamurthy Dvijotham, et al. · *Foundations and Trends® in Privacy and Security* · 2026-12-10 · citas: 29  
-  > This monograph provides a pedagogical tutorial on correlated noise mechanisms, with an emphasis on the theoretical principles governing their design and derivation, as well as practical considerations such as scalability and runtime.
+- **[Reasoning Language Models: A Blueprint](https://doi.org/10.1109/tpami.2026.3763604)**  
+  Maciej Besta, Julia Barth, Eric Schreiber, Ales Kubicek, et al. · *IEEE Transactions on Pattern Analysis and Machine Intelligence* · 2026-12-14 · citas: 126 · [PDF](https://arxiv.org/pdf/2501.11223)  
+  > This work demystifies RLM construction, democratizes advanced reasoning capabilities, and fosters innovation, aiming to mitigate the gap between "rich AI" and "poor AI" by lowering barriers to RLM design and experimentation.
 
-- **[Large Language Model Aided Multi-objective Evolutionary Algorithm: A Low-cost Adaptive Approach](https://doi.org/10.1145/3787965)**  
-  WanYi Liu, Long Chen, Zhenzhou Tang · *ACM Transactions on Evolutionary Learning and Optimization* · 2026-12-14 · citas: 24  
-  > This study proposes a new framework that combines a large language model (LLM) with traditional MOEAs to enhance the algorithm's search capability and generalization performance, and leverages an augmented evaluation function and automated prompt construction within the adaptive mechanism to flexibly adjust the utilization of the LLM.
+- **[Does Artificial Intelligence Help or Hurt Gender Diversity?Evidence from Two Field Experiments on Recruitment in Tech](https://doi.org/10.1086/745464)**  
+  Mallory Avery, Andreas Leibbrandt, Joe Vecci · *Journal of Labor Economics* · 2026-12-18 · citas: 123 · [PDF](https://www.econstor.eu/bitstream/10419/296085/1/cesifo1_wp10996.pdf)
 
-- **[Model Inversion Attacks through Target-Specific Conditional Diffusion Models](https://doi.org/10.1145/3842389)**  
-  Ouxiang Li, Yanbin Hao, Zhicai Wang, Bin Zhu, et al. · *ACM Transactions on Multimedia Computing Communications and Applications* · 2026-12-13 · citas: 23  
-  > This work introduces a novel target-specific conditional diffusion model (CDM) to purposely approximate the target classifier's private data distribution and achieve a superior accuracy-fidelity balance, and proposes an improved max-margin loss that replaces the hard max with top-k maxes.
+- **[What Is the Role of Small Models in the LLM Era?: A Survey](https://doi.org/10.1162/coli.a.652)**  
+  Lihu Chen, Gael P. Varoquaux · *Computational Linguistics* · 2026-12-18 · citas: 102 · [PDF](https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf)
 
-- **[Does Rank Still Matter? Position Bias When AI Agents Shop on Our Behalf](https://doi.org/10.21203/rs.3.rs-11295977/v1)** `Preprint`  
-  Davood Wadi, Yu Ma · *Research Square* · 2026-12-11 · citas: 7 · [PDF](https://www.researchsquare.com/article/rs-11295977/v1.pdf?c=1796996480000)
+- **[Into the Unknown: Benchmarking AI agents on open scientific research problems](https://doi.org/10.21203/rs.3.rs-11776741/v1)** `Preprint`  
+  Seungone Kim, Jiayi Geng, Young-Jun Lee, Bo Liu, et al. · *Research Square* · 2026-12-16 · citas: 16 · [PDF](https://arxiv.org/pdf/2610.19159)
 
-- **[XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures](https://doi.org/10.21203/rs.3.rs-11961883/v1)** `Preprint`  
-  Vitor Ferreira Grizzi, Luke N. Pretzie, Jiayi Xu, Cong Liu · *Research Square* · 2026-12-14 · citas: 4
+- **[Agentic AI Framework for Automated Finite Element Analysis: General Solid Mechanics and Composite Impact Damage](https://doi.org/10.21203/rs.3.rs-11951206/v1)** `Preprint`  
+  Titu Ranjan Sarker, Muhammed Jawaad Zulqernine, Ling Yue, Shaowu Pan, et al. · *Research Square* · 2026-12-16 · citas: 7 · [PDF](https://www.researchsquare.com/article/rs-11951206/v1.pdf?c=1797453647000)
 
-- **[SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962v1)** `Preprint`  
-  Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, et al. · *arXiv cs.RO* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22962v1)
+- **[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363v1)** `Preprint`  
+  Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, et al. · *arXiv cs.CV* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31363v1)
 
-- **[Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](https://arxiv.org/abs/2612.22960v1)** `Preprint`  
-  Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam · *arXiv cs.LG* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22960v1)
+- **[Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://arxiv.org/abs/2612.31362v1)** `Preprint`  
+  Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, et al. · *arXiv cs.CV* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31362v1)
 
-- **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959v1)** `Preprint`  
-  Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, et al. · *arXiv cs.RO* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22959v1)
-
+- **[CaRP: Confidence and Reliability in Parsing](https://arxiv.org/abs/2612.31361v1)** `Preprint`  
+  Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey · *arXiv cs.LG* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31361v1)
 
 
-## Ciencias médicas y de la salud (14)
 
-- **[Neural mechanisms of cortical predictive processing: A collaborative community experiment through the OpenScope program](https://doi.org/10.1152/physrev.90063.2026)**  
-  Ido Aizenbud, Nicholas J. Audette, Ryszard Auksztulewicz, Krzysztof Basiński, et al. · *Physiological Reviews* · 2026-12-09 · citas: 43  
-  > This review synthesizes advances in predictive processing within the sensory cortex and proposes a series of multi-modal and multi-species experiments, collected and shared via the OpenScope program, to address the key question of whether temporal, motor, and omission mismatch stimuli engage shared or distinct mechanisms.
+## Ciencias médicas y de la salud (17)
 
-- **[Fast Implicit Adaptation During Movement-Contingent Learning](https://doi.org/10.1523/eneuro.0365-25.2026)**  
-  Sebastian D’Amario, Jennifer E. Ruttle, Bernard Marius ’t Hart, Denise Y. P. Henriques · *eNeuro* · 2026-12-08 · citas: 15 · [PDF](https://www.eneuro.org/content/eneuro/early/2026/12/07/ENEURO.0365-25.2026.full.pdf)
+- **[El Agente Estructural: An Artificially Intelligent Molecular Editor](https://doi.org/10.1002/ange.8919170)**  
+  Changhyeok Choi, Yunheng Zou, M. Müller, Han Hao, et al. · *Angewandte Chemie* · 2026-12-15 · citas: 25
 
-- **[Quantifying brain-wide cerebrospinal fluid flow dynamics using slow-flow-sensitized phase-contrast MRI](https://doi.org/10.1162/imag.a.1487)**  
-  Zijing Dong, Fuyixue Wang, Amelia Strom, Korbinian Eckstein, et al. · *Imaging Neuroscience* · 2026-12-10 · citas: 14
+- **[PSYCHE: A Multi-faceted Patient Simulation Framework for Evaluation of Psychiatric Assessment Conversational Agents](https://doi.org/10.1145/3873144)**  
+  Jingoo Lee, Kyungho Lim, Young‐Chul Jung, Byung-Hoon Kim · *ACM Transactions on Computing for Healthcare* · 2026-12-18 · citas: 21 · [PDF](https://arxiv.org/pdf/2501.01594)
 
-- **[Bias Assessment and Data Drift Detection in Medical Image Analysis: A Survey](https://doi.org/10.59275/j.melba.2026-d7bb)**  
-  Andrea Prenner, Sebastian Doerrich, Mischa Dombrowski, Francesco Di Salvo, et al. · *The Journal of Machine Learning for Biomedical Imaging* · 2026-12-10 · citas: 13 · [PDF](https://www.melba-journal.org/pdf/2026:053.pdf)
+- **[Generative causal testing bridges data-driven models and scientific theories in language neuroscience](https://doi.org/10.1038/s41593-026-02526-3)**  
+  Richard J. Antonello, Chandan Singh, Shailee Jain, Aliyah R. Hsu, et al. · *Nature Neuroscience* · 2026-12-16 · citas: 18 · [PDF](https://www.nature.com/articles/s41593-026-02526-3.pdf)
 
-- **[LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson’s disease](https://doi.org/10.1093/brain/awag357)**  
-  Thiago Peixoto Leal, Felipe Duarte-Zambrano, Emily Waldo, Miguel Inca‐Martinez, et al. · *Brain* · 2026-12-14 · citas: 12
+- **[Characterizing brain network topography in children with precision neuroimaging](https://doi.org/10.1038/s41593-026-02494-8)**  
+  Damion V. Demeter, Matthew Feigelis, Carolina Badke D’Andrea, Sana Ali, et al. · *Nature Neuroscience* · 2026-12-17 · citas: 16 · [PDF](https://www.nature.com/articles/s41593-026-02494-8.pdf)
 
-- **[Uncertainty as a foundation for trustworthy medical imaging AI: a comprehensive review](https://doi.org/10.1088/1361-6560/aecbee)**  
-  Suyang Xi, Shansong Wang, Mojtaba Safari, Mingzhe Hu, et al. · *Physics in Medicine and Biology* · 2026-12-08 · citas: 12 · [PDF](https://iopscience.iop.org/article/10.1088/1361-6560/aecbee/pdf)
+- **[Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery](https://doi.org/10.1038/s41592-026-03394-2)**  
+  Ismail A. Ahmed, Jing-Jing Liu, Sarah B. Winokur, Krystyna A. Gieniec, et al. · *Nature Methods* · 2026-12-16 · citas: 15 · [PDF](https://www.nature.com/articles/s41592-026-03394-2.pdf)
 
-- **[Is There Too Much of a Good Thing? Meta-regressions of the Effect of Per-Session Volume on Hypertrophy and Strength: A Systematic Review](https://doi.org/10.1007/s40279-026-02590-6)**  
-  Jacob F. Remmert, Joshua C. Pelland, Zac P. Robinson, Seth R. Hinson, et al. · *Sports Medicine* · 2026-12-08 · citas: 11 · [PDF](https://sportrxiv.org/index.php/server/preprint/download/537/1148/1071)
+- **[Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity](https://doi.org/10.1038/s43018-026-01287-z)**  
+  Chao Wang, Yingqin Hou, Jaroslav Žák, Qinheng Zheng, et al. · *Nature Cancer* · 2026-12-15 · citas: 15 · [PDF](https://www.nature.com/articles/s43018-026-01287-z.pdf)
 
-- **[Do GLP-1 receptor agonists alter brain responses to reward-related cues? A systematic review](https://doi.org/10.1177/02698811261506201)**  
-  Vincent Dang, Nicola Sambuco, Luba Yammine, Francesco Versace · *Journal of Psychopharmacology* · 2026-12-14 · citas: 10
+- **[TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis](https://doi.org/10.1038/s43018-026-01294-0)**  
+  Vera Tiedje, Pablo Sánchez Vela, Julie L. Yang, Brian R. Untch, et al. · *Nature Cancer* · 2026-12-16 · citas: 14 · [PDF](https://www.nature.com/articles/s43018-026-01294-0.pdf)
 
-- **[Tools to Assess Audiovisual Health Education Materials' Suitability for Adults: A Scoping Review Protocol](https://osf.io/m7cvz)** `Preprint`  
-  Ana André Baía Campos Mariz Pereira, Ana Filipa Cardoso, Daniela Filipa Batista Cardoso, Inês Rosendo · *OSF Preprints (OSF Preprints)* · 2026-12-11 · citas: 2
+- **[Current validation practice undermines surgical AI development](https://doi.org/10.1038/s41551-026-01841-1)**  
+  Annika Reinke, Z. Li, Minu Dietlinde Tizabi, Pascaline André, et al. · *Nature Biomedical Engineering* · 2026-12-16 · citas: 14 · [PDF](https://www.nature.com/articles/s41551-026-01841-1.pdf)
 
-- **[Optimizing Human-Machine Interface for Real-Time Artificial Intelligence Support in the Operating Room: the CVS Copilot](https://doi.org/10.21203/rs.3.rs-11885032/v1)** `Preprint`  
-  Lorenzo Arboit, Nicolas Chanel, Aditya Murali, Pietro Mascagni, et al. · *Research Square* · 2026-12-10 · citas: 2 · [PDF](https://www.researchsquare.com/article/rs-11885032/v1.pdf?c=1796938151000)
+- **[Updated 5-year outcomes of transcatheter versus surgical aortic valve replacement in patients with severe aortic stenosis at low- to intermediate-surgical risk: a systematic review](https://europepmc.org/article/MED/41672766)** `Metaanálisis`  
+  Marin-Cuartas M, Kawczynski MJ, de Waha S, Kiefer P, et al. · *Heart (British Cardiac Society)* · 2026-12-14 · citas: 14  
+  MeSH: Aortic Valve, Aortic Valve Stenosis, Heart Valve Prosthesis Implantation
 
-- **[Expanded AIS in Large Human Cortical Pyramidal Neurons Accelerates Action Potentials](https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1)** `Preprint`  
-  Driessens, S., Tiszlavicz, A., Bakos, E., Marteijn, H., et al. · *bioRxiv* · 2026-12-12 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.11.773196v1.full.pdf)
+- **[Combined EEG, aEEG and MRI biomarkers in the neonatal period to predict neurodevelopmental outcomes in infants with neonatal encephalopathy: a diagnostic test accuracy systematic review and Bayesian meta-analysis](https://europepmc.org/article/MED/41663195)** `Metaanálisis`  
+  Biagioni T, Forrest CD, Bonezzi L, Webb L, et al. · *Archives of disease in childhood. Fetal and neonatal edition* · 2026-12-15 · citas: 1  
+  MeSH: Brain Diseases, Magnetic Resonance Imaging, Electroencephalography
 
-- **[APOE4 drives neutrophil immunometabolic dysfunction and bacterial infection susceptibility by impairing copper-glutathione homeostasis](https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1)** `Preprint`  
-  Millet, A., Areerasd, E. S., Neumann, N. M., Wong, B. J., et al. · *bioRxiv* · 2026-12-12 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1.full.pdf)
+- **[Management of infectious intracranial aneurysms: a systematic review and network meta-analysis](https://europepmc.org/article/MED/41571460)** `Metaanálisis`  
+  Petry INS, Ribeiro Gonçalves O, Reis de Oliveira R, Lobo K, et al. · *Journal of neurointerventional surgery* · 2026-12-18 · citas: 1  
+  MeSH: Aneurysm, Infected, Intracranial Aneurysm, Disease Management
 
-- **[Tourette syndrome and associated comorbidities: Phenomenology and associated risk factors](https://www.medrxiv.org/content/10.64898/2026.12.11.26370207v1)** `Preprint`  
-  Stylianakis, A. A., Wall, E., Montgomery, A., Wu, W. T., et al. · *medRxiv* · 2026-12-13 · [PDF](https://www.medrxiv.org/content/10.64898/2026.12.11.26370207v1.full.pdf)
+- **[Frozen brain foundation model representations versus quantitative electroencephalography for predicting neurological outcome after cardiac arrest](https://doi.org/10.64898/2026.12.11.26370282)** `Preprint`  
+  Peng Chan Huang · *medRxiv* · 2026-12-15 · citas: 2 · [PDF](https://www.medrxiv.org/content/medrxiv/early/2026/12/15/2026.12.11.26370282.full.pdf)
 
-- **[Inequalities Between Families in Survival and Longevity Are Partially Explained by Socioeconomic Position](https://www.medrxiv.org/content/10.64898/2026.12.11.26370208v1)** `Preprint`  
-  Berg, n. v. d., Dijk, I. K. v., Rodriguez-Girondo, M., Boomsma, D. I. · *medRxiv* · 2026-12-13 · [PDF](https://www.medrxiv.org/content/10.64898/2026.12.11.26370208v1.full.pdf)
+- **[Context-Aware Hematological Intelligence: III. Biological Signal and Dataset Integrity Bound the Discrimination of Thalassemia from Routine Blood Counts](https://doi.org/10.64898/2026.12.16.26370635)** `Preprint`  
+  Aakash Adhya, Nilotpal Banerjee, Prathit Chatterjee · *medRxiv* · 2026-12-17 · citas: 1 · [PDF](https://www.medrxiv.org/content/medrxiv/early/2026/12/17/2026.12.16.26370635.full.pdf)
+
+- **[Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management](https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1)** `Preprint`  
+  Eddins, A. C., Jung, K., Neal, M., Vaisberg, J., et al. · *bioRxiv* · 2026-12-18 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.16.774668v1.full.pdf)
+
+- **[Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury](https://www.biorxiv.org/content/10.64898/2026.12.11.773451v1)** `Preprint`  
+  Sancho, D., MOYA-RUIZ, E., Galan, M., Nunez, V., et al. · *bioRxiv* · 2026-12-18 · [PDF](https://www.biorxiv.org/content/10.64898/2026.12.11.773451v1.full.pdf)
+
+- **[Consistent associations between rare exonic variant burden and child development and cognition in African and European populations](https://www.medrxiv.org/content/10.64898/2026.12.15.26370563v1)** `Preprint`  
+  O'Hare, M. A., Wootton, O., Shadwell, R., Donald, K. A., et al. · *medRxiv* · 2026-12-18 · [PDF](https://www.medrxiv.org/content/10.64898/2026.12.15.26370563v1.full.pdf)
+
+- **[CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records](https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1)** `Preprint`  
+  Rouhollahi, A., Homaei, A., Zancanaro, E., Masoumi, S., et al. · *medRxiv* · 2026-12-18 · [PDF](https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1.full.pdf)
 
 
 
 ## Ciencias sociales (13)
 
-- **[Domestic Climate Policy and Cross-Border Lending](https://doi.org/10.1287/mnsc.2025.03376)**  
-  Emanuela Benincasa, Gazi Kabaş, Steven R. G. Ongena · *Management Science* · 2026-12-08 · citas: 35
+- **[The global housing affordability crisis: Policy options and strategies](https://doi.org/10.1111/1540-6229.70088)**  
+  Albert Sáiz · *Real Estate Economics* · 2026-12-19 · citas: 80 · [PDF](https://www.econstor.eu/bitstream/10419/283421/1/1869513053.pdf)
 
-- **[Consumers’ Reactions to Corporate ESG Performance: Evidence from Store Visits](https://doi.org/10.1287/mnsc.2024.04803)**  
-  Tinghua Duan, Frank Weikai Li, Roni Michaely · *Management Science* · 2026-12-14 · citas: 33
+- **[Viscosity solutions for HJB equations on the process space](https://doi.org/10.4171/jems/1841)**  
+  Jianjun Zhou, Nizar Touzi, Jianfeng Zhang · *Journal of the European Mathematical Society* · 2026-12-17 · citas: 35
 
-- **[Practice Paper: AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads](https://doi.org/10.1287/mksc.2025.0547)**  
-  Yannick Exner, Jochen Hartmann, Ziqian Ding, Shunyuan Zhang, et al. · *Marketing Science* · 2026-12-14 · citas: 28  
-  > A quasi-experimental comparison of 4,633 ‘sibling ads,’ meaning AI-generated and human-made images launched by the same advertisers, in identical campaign settings, at the same time, identifies key visual features influencing consumers’ perceptions of whether an ad looks AI-generated.
+- **[Lost in information: National implementation of global tax agreements](https://doi.org/10.1016/j.jpubeco.2026.105845)**  
+  Annette Alstadsæter, Elisa Casi-Eberhard, Jakob Miethe, Barbara Stage · *Journal of Public Economics* · 2026-12-18 · citas: 31 · [PDF](https://www.sciencedirect.com/science/article/pii/S0047272726002811/pdf)
 
-- **[Pre-IPO Analyst Coverage: Information Production or Hype?](https://doi.org/10.1017/s0022109026103585)**  
-  Chunxin Jia, Ruichang Lu, Jay R. Ritter, Zhen Xie, et al. · *Journal of Financial and Quantitative Analysis* · 2026-12-10 · citas: 23
+- **[Infrastructural Participation in Digital Societies: Challenges and Alternatives](https://doi.org/10.23987/sts.143627)**  
+  Noortje Marres, Brit Ross Winthereik, Gloria González Fuster, Tanja Schneider, et al. · *Science & Technology Studies* · 2026-12-15 · citas: 29 · [PDF](https://sciencetechnologystudies.journal.fi/article/download/143627/104569)  
+  > This article introduces the concept of ‘infrastructural participation’ to evaluate this phenomenon and investigates empirical instances of it in four topical areas: automated vehicles, digital education, citizen science and data protection.
 
-- **[The China-U.S. Equity Valuation Gap](https://doi.org/10.1093/rfs/hhag108)**  
-  Geert Bekaert, Shuojia Ke, Xue Wang, Xiaoyan Zhang · *Review of Financial Studies* · 2026-12-11 · citas: 18
+- **[“Prediscursive Epistemic Injury”: Recognizing Another Form of Epistemic Injustice?](https://doi.org/10.5206/fpq/2018.4.6232)**  
+  Andrea Lobb · *Feminist Philosophy Quarterly* · 2026-12-17 · citas: 23 (OpenCitations: 9) · [PDF](https://ojs.lib.uwo.ca/index.php/fpq/article/download/6232/4989)
 
-- **[Carbon Offsets: Decarbonization or Transition‐Washing?](https://doi.org/10.1111/jofi.70108)**  
-  Sehoon Kim, Tao Li, Yanbin Wu · *The Journal of Finance* · 2026-12-10 · citas: 18 · [PDF](https://www.ecgi.global/sites/default/files/2026-07/carbon-offsets.pdf)
+- **["A Party That Never Stops": Returnable Settings and Controllable Presence in Young People's Third Places on Discord](https://doi.org/10.1145/3859410)**  
+  JaeWon Kim, Thea Klein-Balajee, Ryan Kelly, Alexis Hiniker · *Proceedings of the ACM on Human-Computer Interaction* · 2026-12-17 · citas: 20
 
-- **[Household Responses to Phantom Riches](https://doi.org/10.1093/rfs/hhag110)**  
-  Samuli Knüpfer, Ville Rantala, Erkki Vihriälä, Petra Vokatá · *Review of Financial Studies* · 2026-12-11 · citas: 15
+- **[Online Mechanism Design with Predictions: Maximizing Revenue from a Dynamic Set of Buyers](https://doi.org/10.1287/opre.2024.1390)**  
+  Eric Balkanski, Vasilis Gkatzelis, Xizhi Tan, Cherlin Zhu · *Operations Research* · 2026-12-16 · citas: 20 · [PDF](https://arxiv.org/pdf/2310.02879)
 
-- **[Voting Rationales](https://doi.org/10.1017/s0022109026103573)**  
-  Roni Michaely, Silvina Rubio, Irene Yi · *Journal of Financial and Quantitative Analysis* · 2026-12-10 · citas: 15 · [PDF](https://www.ecgi.global/sites/default/files/2026-09/fin-928-2023_voting_rationales_4.pdf)
+- **[College Application Mistakes and the Design of Information Policies at Scale](https://doi.org/10.1086/745387)**  
+  Tomás Larroucau, Ignacio Ríos, Anaïs Fabre, Christopher A. Neilson · *Journal of Political Economy* · 2026-12-16 · citas: 18
 
-- **[The Complexity of Robust Pricing for a European Exchange Option](https://doi.org/10.20944/preprints202612.1115.v1)** `Preprint`  
-  Sebastian Ben Daniel · *Preprints.org* · 2026-12-10 · citas: 2
+- **[Open Research: Examples of good practice, and resources across disciplines (2027 edition)](https://doi.org/10.31219/osf.io/3r8hb_v3)** `Preprint`  
+  Emily Kate Farran, Priya Silverstein, Aminath A. Ameen, Iliana Misheva, et al. · *OSF Preprints (OSF Preprints)* · 2026-12-16 · citas: 9 · [PDF](http://osf.io/3r8hb/)
 
-- **[Constitutional Failure by Design: Executive Power, Institutional Architecture and Tanzania’s Unfinished Constitution-Making Process, 2011–2015](https://doi.org/10.31219/osf.io/tq6rz)** `Preprint`  
-  Rutashubanyuma Nestory · *OSF Preprints (OSF Preprints)* · 2026-12-11 · citas: 1
+- **[Tier Four: Constitutional Non-Compliance](https://doi.org/10.31219/osf.io/37t5d)** `Preprint`  
+  Christopher Armitage · *OSF Preprints (OSF Preprints)* · 2026-12-16 · citas: 3 · [PDF](https://zenodo.org/records/24202925/files/Tier-Four-Constitutional-Non-Compliance.pdf)
 
-- **[Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France](https://arxiv.org/abs/2612.22804v1)** `Preprint`  
-  Alejandro M. F. Rivas · *arXiv physics.soc-ph* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22804v1)
+- **[Tariff Propagation and Strategic Trade Policy in Multimarket Networks](https://arxiv.org/abs/2612.31339v1)** `Preprint`  
+  Alba Ochoa, Norma Olaizola · *arXiv econ.TH* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31339v1)
 
-- **[Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI](https://arxiv.org/abs/2612.22768v1)** `Preprint`  
-  Qing Xiao, Hancheng Cao, Arvind Karunakaran · *arXiv cs.HC* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22768v1)
+- **[Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences](https://arxiv.org/abs/2612.31299v1)** `Preprint`  
+  Philipp Bach, Victor Chernozhukov, Sven Klaassen, Jannis Kueck, et al. · *arXiv econ.EM* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31299v1)
 
-- **[Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated](https://arxiv.org/abs/2612.22758v1)** `Preprint`  
-  Zihan Chen, Di Zhu, Lei Nico Zheng · *arXiv cs.HC* · 2026-12-14 · [PDF](https://arxiv.org/pdf/2612.22758v1)
+- **[Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them](https://arxiv.org/abs/2612.31238v1)** `Preprint`  
+  Toan Thang Nguyen, Daniel Chung, Duc Tran Trung, Doanh Nguyen-Ngoc · *arXiv cs.MA* · 2026-12-18 · [PDF](https://arxiv.org/pdf/2612.31238v1)
 
 
 
-## Humanidades y artes (10)
+## Humanidades y artes (8)
 
-- **[Object-files are hybrid indexicals at the perception/cognition interface](https://doi.org/10.1017/s0140525x26105238)**  
-  Michael Murez, Joulia Smortchkova, Louise Goupil, Francois Recanati · *Behavioral and Brain Sciences* · 2026-12-14 · citas: 2 · [PDF](https://philpapers.org/archive/MUROAH-2.pdf)
+- **[In Search of Authentic and Adapted Literary Texts in Textbooks for Young Learners of English as a Foreign Language](https://doi.org/10.26529/cepsj.1906)**  
+  Ivana Milković, Ivana Cindrić, Diana Cvitanović · *Center for Educational Policy Studies Journal* · 2026-12-17 · citas: 3 · [PDF](https://www.cepsj.si/index.php/cepsj/article/download/1906/810)
 
-- **[Copular complementizers in Bantu](https://doi.org/10.1075/lv.25016.glu)**  
-  John Gluckman · *Linguistic Variation* · 2026-12-11 · citas: 1
+- **[Design and Evaluation of an AI-mediated Visual Co-creation System for Participatory Cultural Heritage in Museums](https://doi.org/10.1145/3843237)**  
+  Bolun Zhang, Lingyan Guo, Han Cheng, Da Sun · *Journal on Computing and Cultural Heritage* · 2026-12-17 · citas: 2
 
-- **[Text mining Freud’s complete works: mapping lexical and affective organization in the Portuguese Imago edition](https://doi.org/10.1007/s11135-026-03163-5)**  
-  Alana Alves Farias, Kiyoshi F. Fukutani · *Quality & Quantity* · 2026-12-09 · citas: 1 · [PDF](https://link.springer.com/content/pdf/10.1007/s11135-026-03163-5.pdf)
+- **[Reframing Museum Intelligence: A Survey of Large Language Models in Museums](https://doi.org/10.1145/3856306)**  
+  Fan Bu, Zhan Li, Yu Jiang, Ziyao Liu · *Journal on Computing and Cultural Heritage* · 2026-12-17 · citas: 2
 
-- **[‘Yes, and …’: cultivating new ways of collaboration in philosophical enquiry through Improv](https://doi.org/10.1093/jopedu/qhag076)**  
-  Aline Nardo, Ramsey Affifi, Sara Hardman · *Journal of Philosophy of Education* · 2026-12-09 · citas: 1
+- **[Rest as Telos: Schopenhauer’s Pendulum and the Meaning of Life](https://doi.org/10.1515/sats-2026-0010)**  
+  Aleksandar Fatić · *SATS* · 2026-12-18 · citas: 1 · [PDF](https://philpapers.org/archive/FATRAT.pdf)
 
-- **[From production to global collaboration: teaching the film industry through production and peer mentorship](https://doi.org/10.14324/fej.09.2.03)**  
-  Paul Scott Rickwood · *Film Education Journal* · 2026-12-15
+- **[Radio Plays for Babies: Inspiration for Music Didactic Units in the Early Period](https://doi.org/10.26529/cepsj.1923)**  
+  Katarina Zadnik, Petra Brdnik Juhart, Lia Katarina Kompan Erzar · *Center for Educational Policy Studies Journal* · 2026-12-17 · citas: 1
 
-- **[A critical transdisciplinary analysis of heritage tourism governance and management: the case of Al-Ula](https://doi.org/10.1108/jchmsd-06-2024-0133)**  
-  Mohamad Kashef, Duaa Balkhy · *Journal of Cultural Heritage Management and Sustainable Development* · 2026-12-15
+- **[A Posteriori Russellian Physicalism, Revealed](https://doi.org/10.1080/00048402.2026.2764772)**  
+  Marcelino Botin · *Australasian Journal of Philosophy* · 2026-12-17 · citas: 1 · [PDF](https://philpapers.org/archive/BOTAPR-2.pdf)
 
-- **[A multidimensional framework for evaluating digital preservation systems: sustainability and intelligent assessment](https://doi.org/10.1108/pmm-09-2026-0110)**  
-  Moustafa Amroune, Fatiha Goumid · *Performance Measurement and Metrics* · 2026-12-15
+- **[Trust from mistrust: How mistrust can turn gullibility into rational trust](https://doi.org/10.1007/s11229-026-05919-w)**  
+  Mark Alfano, Steven Bland, Michał Klincewicz, Robert Malcolm Ross · *Synthese* · 2026-12-16 · citas: 1 · [PDF](https://link.springer.com/content/pdf/10.1007/s11229-026-05919-w.pdf)
 
-- **[Scale development and validation for assessing the digital preservation preparedness of libraries: a survey of selected higher education institutions in Pakistan](https://doi.org/10.1108/gkmc-12-2024-0869)**  
-  Rafiq Ahmad, Muhammad Rafiq, Muhammad Fahad Khalil, Muhammad Haris Khalil · *Global Knowledge, Memory and Communication* · 2026-12-15
-
-- **[Dynamical Architecture and the Physical Organization of Evolution](https://doi.org/10.21203/rs.3.rs-11603057/v1)** `Preprint`  
-  Behruz Ebrahimi · *Research Square* · 2026-12-09 · citas: 1 · [PDF](https://www.researchsquare.com/article/rs-11603057/v1.pdf?c=1796836240000)
-
-- **[Enhancing Undergraduates’ Speaking Skills through Gemini-Guided Pronunciation Practice at Bonga University, Ethiopia](https://doi.org/10.21203/rs.3.rs-12061572/v1)** `Preprint`  
-  Tilahun Gebretsadik Adare, Mihiretu Birhanu, Solomon Belayneh · *Research Square* · 2026-12-14
+- **[Distinction, Persistence, Ordering: On Why Absolute Nothing was Never a Candidate](https://doi.org/10.1515/mp-2026-0050)**  
+  Nikita Sergeyevich Shchevyev · *Metaphysica* · 2026-12-16 · citas: 1 · [PDF](https://philpapers.org/archive/SHCDPO-2.pdf)
 
 
 
@@ -228,4 +232,4 @@
 
 Nada de este contenido me pertenece. Los artículos, resúmenes y metadatos son de sus autores y editoriales. Aquí solo se enlaza a las fuentes originales, sin alojar PDFs y sin fines comerciales.
 
-Generado automáticamente el 2026-12-15 09:20 UTC · código abierto (MIT) de Karen Salazar.
+Generado automáticamente el 2026-12-21 20:41 UTC · código abierto (MIT) de Karen Salazar.
