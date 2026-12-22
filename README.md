@@ -52,7 +52,7 @@ Cada fuente tiene un tope de consultas por ejecución, una pausa entre llamadas 
 
 ## Créditos
 
-Idea y decisiones del proyecto: Karen Salazar. Construido con ayuda de [Claude](https://claude.ai) (Anthropic), que colaboró en el diseño, el código y la documentación. Gracias a OpenAlex, arXiv, Europe PMC, bioRxiv/medRxiv, Semantic Scholar, Unpaywall, OpenCitations y Crossref por sus datos abiertos.
+Desarrollado por Karen Salazar, con asistencia de herramientas de IA para aceleración de código y documentación. Gracias a OpenAlex, arXiv, Europe PMC, bioRxiv/medRxiv, Semantic Scholar, Unpaywall, OpenCitations y Crossref por sus datos abiertos.
 
 ## Licencia
 
